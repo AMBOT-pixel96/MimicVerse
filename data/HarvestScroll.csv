@@ -206,3 +206,4 @@ seq_id,file_name,timestamp_utc,posts,subreddits,harvester_type,size_bytes
 205,reddit_2026-11-30_2040.csv,2026-11-30 20:40:58,1043,57,v1.5-panel,198695
 206,reddit_2026-12-01_1239.csv,2026-12-01 12:39:13,1043,57,v1.5-panel,198939
 207,reddit_2026-12-02_1325.csv,2026-12-02 13:25:26,1043,57,v1.5-panel,199952
+208,reddit_2026-12-03_1740.csv,2026-12-03 17:40:42,1043,57,v1.5-panel,199062
