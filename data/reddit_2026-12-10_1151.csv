@@ -1,0 +1,1037 @@
+harvested_at,region,subreddit,title,score,num_comments,created_utc,joy,anger,fear,sadness,surprise,polarity,score_source
+2026-12-10T11:45:15Z,global_news,worldnews,Netanyahu told to vacate Knesset office as Eisenkot prepares to take power,5841,262,1796884726.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,"Germany approves opt-out system for organ donation from 2030, under which people will be considered potential donors after their death unless they have explicitly objected during their lifetime.",2456,339,1796875824.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,"FBI Director Kash Patel Makes Unannounced Moscow Visit, Reportedly Meets Russia’s FSB Chief",24630,1442,1796841186.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Politico names Zelenskyy Europe's most influential person for second time,757,12,1796893286.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,NATO Cyber Chief Urges Governments and Citizens to Go Offline,887,87,1796887533.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,US asked Ukraine not to strike Moscow during FBI director Kash Patel's unannounced visit to Moscow,5898,475,1796845451.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Two scientists killed in Russian nuclear plant explosion ‘were working on experimental weapons’,358,40,1796899256.0,0.0,0.5,0.5,0.0,0.0,-0.03333333333333333,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,"Russia strikes shopping mall in Ukraine's Chernihiv at rush hour, as trolleybus pulls up at stop. Rescuers search rubble for over four hours and found one victim",2555,36,1796858195.0,0.0,0.5,0.0,0.5,0.0,-0.07500000000000001,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,"'Vile war crime' — russia attacks shopping mall in Chernihiv, killing 1, injuring 33",737,8,1796876737.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Russian nuclear plant blast killed scientists behind experimental military project,227,19,1796899454.0,0.0,0.5,0.5,0.0,0.0,-0.12000000000000002,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Ukraine’s General Staff “Thanks” Gerasimov for Lying to Putin About Battlefield Victories,4606,89,1796836892.0,0.0,0.0,0.0,0.0,0.0,0.125,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Trump administration moves to ban Canadian companies from bidding on U.S. federal contracts,1565,339,1796852830.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,US seeks answers as Australia’s Japanese missile production partnership could cut dependence on America,1409,236,1796852924.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Pakistan’s Prime Minister would have been killed during the India-Pakistan conflict if he had not intervened to stop the war. Trump claims.,156,41,1796894345.0,0.0,1.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Finland warns Zelenskyy not to strike Russian ships in Baltic,1179,284,1796854119.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Rubio warns Venezuela opposition against cancelling U.S. oil deals,574,92,1796866509.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,"Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",191,63,1796887452.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,worldnews,Gadi Eisenkot secures deal with Ultra-Orthodox party to oust Benjamin Netanyahu,787,40,1796857935.0,0.0,0.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",8352,904,1796865933.0,0.0,0.0,0.0,0.0,0.0,-0.3,lexicon
+2026-12-10T11:45:15Z,global_news,news,American Bar Association stripped of ability to accredit law schools.,22581,1521,1796853404.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Fourteen US sailors took their lives during Iran war, navy confirms",24968,1120,1796845884.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,Andrew Tate charged with four counts of sexual activity with a child,71202,10180,1796830707.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",5409,390,1796843531.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,global_news,news,"CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",7623,440,1796834723.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court,5891,420,1796831480.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,AI warning from doctors as families blame ChatGPT for sons' deaths,1229,281,1796857138.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,"With measles spreading, US pediatricians advise vaccinating more babies early",1808,142,1796846021.0,0.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Hiroshima, Japan dental clinic shooting leave two dead, suspect and victim identified. Victim 67-year-old clinic head, suspect 85-year-old South Korean patient",280,18,1796879460.0,0.0,0.0,0.0,1.0,0.0,-0.03,lexicon
+2026-12-10T11:45:15Z,global_news,news,Two dead at Japan dental clinic after reports of gunfire,3240,287,1796826079.0,0.0,0.0,0.0,1.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space — 69 portable gas turbines emit 19x the permitted rate, Mississippi gas turbines were driving 1,200 kg per hour of emissions",60,3,1796902726.0,0.0,0.0,0.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,global_news,news,Iran in public shutdown over flu outbreak and gas shortages,319,21,1796856059.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction,764,67,1796838140.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,Advocates push to delay Snap cuts as states brace for billions in costs,705,86,1796831451.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,news,Supreme Court will hear arguments in Ohio zoning case involving Orthodox Jewish prayer group,433,61,1796838745.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",817,9,1796825065.0,0.0,1.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,global_news,news,"Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",10045,2084,1796779250.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,global_news,news,Flights cancelled across Japan after outage hits travel software firm Amadeus,1173,84,1796815011.0,0.0,0.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,global_news,news,Thousands evacuated from riot-hit Papua city as Indonesia makes 'hoax' arrests,232,9,1796844006.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,Brazil: Trump is Meddling in South America's Largest Trade Bloc,42,6,1796870751.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,Zelenskyy: Trump doesn’t want Ukraine to win,275,75,1796825265.0,1.0,0.0,0.0,0.0,0.0,0.8,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit,22,5,1796864972.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,Top Commander Pushed for More Planning in Secret Message Before War,24,2,1796858351.0,0.0,1.0,0.0,0.0,0.0,0.19999999999999998,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss,46,106,1796841721.0,0.0,0.0,1.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,US asked Ukraine not to strike Moscow during FBI director Kash Patel's unannounced visit to Moscow,36,6,1796845196.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,Iran on lockdown after blockade triggers fuel and vaccine crises,194,82,1796812259.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"In a Singapore office complex, Australian and American spy allegations collide",6,1,1796862566.0,0.0,0.0,0.0,0.0,0.0,-0.09999999999999999,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,The New MAD: Technology Is Making War Less Effective—and Less Likely,10,8,1796843036.0,0.0,1.0,0.0,0.0,0.0,-0.03699494949494949,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,China’s Hidden Cyber Risk: Beijing’s Hackers for Hire Complicate AI Cooperation With America,6,2,1796842610.0,0.0,0.0,1.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"Preparations are underway to ban the AfD, potentially targeting its pro-putin wing. The German Federal Council (representing the 16 German states) will vote next friday. A majority of states is expected to vote in favor",957,429,1796746522.0,0.0,0.0,1.0,0.0,0.0,-0.02,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"Houthi Missiles hit famous Saudi ""Kingdom Tower""",199,53,1796773896.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,The German far right is no US ally. It says so itself.,125,26,1796782263.0,0.0,0.0,0.0,0.0,0.0,0.12857142857142856,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war, while both sides wait to see who will run out of money first",383,127,1796756168.0,0.0,0.6666666666666666,0.0,0.0,0.3333333333333333,0.00714285714285715,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"Ukraine, US, Europe to discuss peace efforts today, Kyiv says",5,0,1796827836.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"CIA is sharing secret economic intelligence with top AI companies, officials say",11,2,1796799122.0,0.0,0.0,0.0,0.0,0.0,0.075,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,Far-right politician elected to lead German state for first time since World War II,161,30,1796730433.0,0.0,0.5,0.0,0.0,0.5,0.15892857142857142,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,"Germany Plans to Send Military Personnel, Intel to Ukraine",118,12,1796736294.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,global_news,geopolitics,China's politics and AI sector shaken as new links emerge in Nvidia probe,18,1,1796761403.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Netanyahu’s opponents prepare for crucial vote that will decide his fate,8,3,1796872088.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Trump will gloat at Iran’s shutdown. But it signals more pain for him,3,1,1796824669.0,0.0,0.0,0.0,1.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"Treasury Secretary Scott Bessent said that Iran's economy is on the brink of collapse under Western sanctions amid the nearly 10-month war: ""We cut the financial head of the snake that is the murderous Iranian regime. We have proven to the world that it can live without Iranian oil.""",1,1,1796842063.0,0.0,0.5,0.5,0.0,0.0,0.05909090909090909,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"Israeli opposition leader Gadi Eisenkot announced he had formed a new government and would seek a confidence vote in the Knesset in the days to unseat PM Benjamin Netanyahu: ""Isreal today is governed by a leadership that has no qualms about subordinating national interests to political interests.""",30,8,1796766493.0,0.0,0.0,0.0,0.0,0.0,0.06818181818181818,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Putin’s Starlink rival will shorten Russia’s ‘kill chain’ – and Britain is worried,2,2,1796813835.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Tucker Carlson Interviews Iran’s Foreign Minister Abbas Araghchi,1,1,1796810072.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Former British ambassador Craig Murray relaxes in the Iranian port city of Bandar Abbas and explains who controls the Strait of Hormuz.,6,1,1796731717.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Don’t write off Netanyahu. He’s been here before,6,4,1796729420.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Iran war live: US unveils new sanctions against Tehran,1,1,1796754196.0,0.0,1.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"UK to deliver ""significant"" package of Storm Shadow missiles to Ukraine",1,1,1796741591.0,0.0,0.0,0.0,0.0,0.0,0.375,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,U.S. Withdraws Deportation Protections for Somali Nationals Amid Trump’s Fraud Campaign,0,5,1796728951.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Special Representatives Take Over Ukraine Talks,1,1,1796725008.0,0.0,0.0,0.0,0.0,0.0,0.35714285714285715,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"Houthi drone hit Riyadh's Faisaliah Tower, marking the fifth strike on an office skyscraper in the Saudi capital since the war between Ansar Allah and the Saudi-led coalition escalated in September 2026.",6,1,1796666532.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"Risk of wider war in Europe if Putin not stopped, UK warned",2,3,1796669538.0,0.0,0.5,0.5,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"Marine Le Pen, far-right leader of France's National Rally party, vowed to revoke her recognition of the State of Palestine if she wins 2027's presidential election: ""I would be the first to fervently push for a two-state solution once that state is no longer a terrorist state controlled by Hamas.""",22,11,1796617540.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.3333333333333333,0.23392857142857143,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"US has no clear exit strategy for its war with Iran, Doha Forum speakers warn",3,1,1796647135.0,0.0,0.5,0.5,0.0,0.0,-0.05000000000000001,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,UK warned to prepare for Russian arson attacks,1,3,1796651572.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,The four reasons Putin thinks he can outlast Europe,0,3,1796644816.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,Ukraine urges UK to ramp up pressure on Trump over Starlink,1,2,1796640489.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,internationalpolitics,"U.S Secretary of War Pete Hegseth after the execution of Nidal Hasan, the gunman of the 2009 Fort Hood shooting attack: ""Islamists dead by firing squad, dead by torpedo, dead by tomahawk. Like World War Two, we now fight to win. And we fight without tying a hand behind our back.""",18,16,1796581628.0,0.14285714285714285,0.42857142857142855,0.0,0.42857142857142855,0.0,-0.03333333333333335,lexicon
+2026-12-10T11:45:15Z,global_news,economics,House passes bill to ban Chinese vehicles in the U.S. through at least 2042,2632,767,1796865683.0,0.0,0.0,1.0,0.0,0.0,-0.15,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"Fed unanimously hikes rates to 4%-4.25% and signals two more next year, four days after Trump's aide emailed governors demanding 'giant' cut",2070,121,1796851857.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,global_news,economics,What the World’s Richest Man Did to the World’s Poorest Children,496,58,1796879202.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Fed hikes rates by a quarter point for a second time this year,1924,276,1796842884.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"Economy 'closer to 1920s' than we should be comfortable with, economist warns | PBS News Hour",1673,90,1796835379.0,0.0,0.0,0.0,0.0,0.0,0.4,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Trump Media faces mounting financial pressure as falling Bitcoin prices trigger margin calls on $450 million in loans,1182,37,1796841642.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"Senate stumbles on funding proposal, as shutdown looms",326,10,1796862656.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India,114,20,1796871893.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"November home sales plunge nearly 15%, even as prices finally fall",741,161,1796828581.0,0.0,0.0,0.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Fed Hikes Rates Again and Signals More Increases Are Likely,329,14,1796843460.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts,4864,186,1796785730.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes,103,45,1796859211.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,The closely watched CPI inflation report will be released Thursday. Here's what to expect,85,19,1796854599.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",154,38,1796838893.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Citadel Securities Warns Credit ‘Regime Shift’ to Widen Spreads,44,5,1796861426.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,Car prices to tick up as AI data centers gobble up chips needed by automakers,162,26,1796832672.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",79,1,1796843452.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,global_news,economics,"Boston sues fire truck manufacturers, private equity firm, alleging scheme to drive up prices",2505,83,1796771512.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,global_news,climate,The World Is Burning. We Should Be Allowed to Talk About It.,877,16,1796861971.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"Next year is set to be the hottest on record for the planet, 'likely by a large margin,' according to a new forecast from the UK Met Office",443,40,1796868694.0,1.0,0.0,0.0,0.0,0.0,0.08766233766233766,lexicon
+2026-12-10T11:45:15Z,global_news,climate,Biologists brace for mass animal deaths along the California coast: 'Not going to be pretty',481,79,1796849546.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,global_news,climate,DOGE Deleted This Last Year. We Recreated it With Public Climate Data,614,14,1796843156.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"2027 'virtually certain' to be world's hottest on record, says Met Office",28,7,1796895193.0,1.0,0.0,0.0,0.0,0.0,0.21428571428571427,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"Data centers can produce pollution that is detectable from space, MIT study finds",279,7,1796833589.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why. If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this century.",8,2,1796899398.0,1.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,global_news,climate,The World Is Burning. We Should Be Allowed to Talk About It.,19,2,1796880239.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,climate,The Battery Technology Unlocking an Era of Electric Trucking | Swapping stations slash recharging times for giant vehicles to minutes. That’s accelerating a shift from diesel power in China and potentially in other markets too.,49,1,1796861507.0,0.0,0.0,0.0,0.0,0.0,-0.0625,lexicon
+2026-12-10T11:45:15Z,global_news,climate,The White House plans to use a newly enacted federal permitting law to expedite construction of a controversial natural gas pipeline in upstate New York that has been stalled for more than a decade over concerns about water quality.,110,24,1796839327.0,0.0,0.0,0.0,0.0,0.0,0.23712121212121215,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"On this day, December 10 in 1985, Carl Sagan testified to US Senators on climate danger. He explained the basic physics of carbon dioxide build up and its consequences.",3,0,1796902589.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"New Zealand on track to miss 2050 net-zero climate target. The country is also projected to miss its 2030 target to reduce methane by 10 percent, relative to 2017 levels.",117,40,1796830195.0,0.0,0.0,0.0,0.0,0.0,0.04545454545454545,lexicon
+2026-12-10T11:45:15Z,global_news,climate,Record ocean heat wave sparks fear of California sea lion die-off - Biologists brace for more mass animal deaths along the California coast,62,11,1796842916.0,0.5,0.0,0.5,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,global_news,climate,Trump cut funding for an Arctic climate report. Scientists produced it anyway,1171,14,1796783536.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",378,13,1796801642.0,0.0,0.0,1.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"Global carbon emissions hit record high last year, new data shows. Thinktank finds emissions from burning and producing gas rose by more than a tenth and coal use also increased.",164,23,1796812161.0,1.0,0.0,0.0,0.0,0.0,0.23272727272727275,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",16,1,1796856632.0,0.0,0.0,0.0,0.0,0.0,-0.06787878787878789,lexicon
+2026-12-10T11:45:15Z,global_news,climate,US solar capacity surpasses 300GW |  Solar and energy storage accounted for 76% of new electricity-generating capacity added to the grid in the first three quarters of 2026  #GlobalCarbonFeeAndDividendPetition,52,4,1796833840.0,0.0,0.0,0.0,0.0,1.0,0.19318181818181818,lexicon
+2026-12-10T11:45:15Z,global_news,climate,"Ocean current collapse won’t plunge parts of the planet into a deep freeze, new study suggests. At least, not yet",41,9,1796836532.0,0.5,0.0,0.5,0.0,0.0,-0.04090909090909091,lexicon
+2026-12-10T11:45:15Z,global_news,environment,AI’s water use is colossal — scientists are now revealing just how big,784,90,1796861503.0,0.0,0.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,global_news,environment,Biologists brace for mass animal deaths along the California coast: 'Not going to be pretty',653,15,1796849458.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",95,4,1796881632.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,global_news,environment,Power Plant for Elon Musk Data Center Emits 19 Times More Nitrogen Oxide Than Expected: Study,1454,31,1796815782.0,0.0,0.0,0.0,0.0,0.0,0.10000000000000002,lexicon
+2026-12-10T11:45:15Z,global_news,environment,AI’s water use is colossal — scientists are now revealing just how big |,57,0,1796864776.0,0.0,0.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,global_news,environment,Greater gliders are the ‘canaries in the coal mine’ for Australia’s forests,23,1,1796877418.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Global temperatures expected to average 1.7C above pre-industrial levels, with El Niño adding to warming caused by greenhouse gasses. Just three years after we first experienced a calendar year above 1.5C, we are now facing the prospect of obliterating that record.",8,1,1796893448.0,0.5,0.0,0.0,0.0,0.5,0.1142857142857143,lexicon
+2026-12-10T11:45:15Z,global_news,environment,New study finds AI data center pollution may be deadliest far from the facilities,88,1,1796841993.0,0.0,0.0,0.0,0.0,0.0,0.04545454545454545,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"How much Amazon deforestation have Mennonites caused? New analysis tallies the damage. The conservative Christian group has established colonies dedicated to agriculture in Peru, Bolivia and Colombia, and has attempted to expand to other parts of the biome.",49,3,1796850474.0,0.0,0.0,0.0,0.0,0.0,0.05284090909090909,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Top retailers sold real ostrich feathers labelled as fake, investigation finds. Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say.",4,0,1796899759.0,0.0,0.0,0.0,0.0,0.0,-0.06944444444444443,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space — 69 portable gas turbines emit 19x the permitted rate, Mississippi gas turbines were driving 1,200 kg per hour of emissions",34,1,1796854712.0,0.0,0.0,0.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’. Sales of exotic reptiles for the pet market increased by nearly 1,000% in Brazil between 2021 and 2025, driven by social media, illegal markets and loopholes in the law.",3,0,1796900637.0,0.0,0.0,0.5,0.5,0.0,0.1266666666666667,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",262,5,1796810908.0,0.0,0.0,1.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,global_news,environment,Study: Global warming likely to outweigh ocean current collapse,3,0,1796893419.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Thawing Permafrost Has Triggered Thousands of Landslides in the Arctic. Between 1984 and 2013, the number of active thaw slumps on Banks Island increased approximately 60-fold. More than 4,500 new landslides were recorded over the three decades.",30,1,1796844707.0,0.0,0.0,0.0,0.0,0.0,0.025757575757575757,lexicon
+2026-12-10T11:45:15Z,global_news,environment,Power Plant for Elon Musk Data Center Emits 19 Times More Nitrogen Oxide Than Expected: Study,77,1,1796825108.0,0.0,0.0,0.0,0.0,0.0,0.10000000000000002,lexicon
+2026-12-10T11:45:15Z,global_news,environment,The Arctic Report Card was just released. Among the many worrisome trends highlighted in this year’s report is that the Pacific Arctic basin is acidifying 2 to 4 times faster than the global ocean average.,75,3,1796824649.0,0.0,0.0,0.0,0.0,0.0,0.11666666666666665,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Jaguar trade goes underground as law enforcement strengthens in Latin America. Jaguars (Panthera onca), the Americas’ biggest cats, roam forest and wetland habitats all the way from Mexico to Argentina.",15,0,1796849156.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary). The endangered Caspian seal faces many challenges to its survival, with its population dropping by more than 90% in the past century due to hunting, mortality in fishing nets, and habitat loss.",30,0,1796834828.0,0.5,0.0,0.0,0.5,0.0,0.15625,lexicon
+2026-12-10T11:45:15Z,global_news,environment,"Ocean current collapse won’t plunge parts of the planet into a deep freeze, new study suggests. At least, not yet",26,5,1796836486.0,0.5,0.0,0.5,0.0,0.0,-0.04090909090909091,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"Days after seeking police protection, educator Khan Sir critically injured in road accident",184,16,1796898137.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"In UP, 2 Men Were Jailed For Gang Rape. 9 Years Later, Woman Says It Was A Dream",525,64,1796875053.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"Gujarat Teen Arrested For Running Cyber Fraud Platform, 1.5 Lakh People Affected",127,13,1796895895.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"Specially-Abled Girl, 10, Raped And Murdered In Pune, 3 Labourers Arrested",324,25,1796876703.0,0.0,0.0,0.0,0.0,0.0,0.35714285714285715,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"An Institutional Murder of People's Marx: 35-year-old documentary filmmaker Vishal Singh died in a Lucknow Jail on Monday, after suffering from several chronic medical conditions. He was jailed under UAPA and was waiting for his trial for more than a year.",442,29,1796870030.0,0.0,0.3333333333333333,0.0,0.6666666666666666,0.0,0.08333333333333333,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"BREAKING | Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Tree For Urs Festival | The Court also barred animal sacrifice, cooking and carrying of non-vegetarian food at the Dargah during the festival.",141,34,1796889916.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"She Hid An iPhone. Her Sister, Boyfriend Slit Her Throat, Burnt Body",161,16,1796881418.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"In 2017, 2 UP men were jailed for gang rape. 9 years later, woman tells court, ‘It was a dream’",104,15,1796887938.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,Bengal interfaith couple gets HC protection; Hindutva outfit says won’t allow Hindu-Muslim relationships,41,7,1796897964.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"McDonald's India app let me reduce any order to ₹1, but their bug bounty programme never responded.",953,85,1796833023.0,0.0,0.0,0.0,0.0,0.0,-0.3,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"I thought my workplace would be a safe space, but apparently my body is office gossip too.",54,16,1796884232.0,0.0,0.0,0.0,0.0,0.0,0.18,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"Civic bodies may have to compensate victims of stray dog attacks, says Supreme Court",37,17,1796891111.0,0.0,0.5,0.0,0.5,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"18.5 lakh kirana stores will shut down by 2030-31 due to quick commerce, warns retailers’ association",1260,188,1796820164.0,0.0,0.0,0.0,0.0,0.0,0.017592592592592587,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"20-year-old woman leaves parents to live with partner, father moves Gujarat HC against daughter's live-in relationship; court refuses to recognise their live-in agreement as he is not 21 yet, sends her to shelter home",28,2,1796897246.0,0.0,0.0,0.0,0.0,0.0,0.12727272727272726,lexicon
+2026-12-10T11:45:15Z,south_asia,india,The Ambani Files: Beyond the Public Image | A Film by Sabeer Bhatia (Watch Before It Gets Deleted),524,48,1796836641.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe",430,19,1796837023.0,0.0,0.0,0.0,0.0,0.0,-0.4000000000000001,lexicon
+2026-12-10T11:45:15Z,south_asia,india,Supreme Court verdict on fake encounters not implemented; how can we ask victims to trust courts? Justice Ujjal Bhuyan,24,3,1796893098.0,0.0,0.0,0.0,1.0,0.0,-0.5,lexicon
+2026-12-10T11:45:15Z,south_asia,india,"Great Nicobar airport: 70,000 trees missing from project records | India News",80,3,1796866982.0,1.0,0.0,0.0,0.0,0.0,0.30000000000000004,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,South African victim's family claims Pakistan deliberately sacrificed foreign hostages in Reko Diq rescue (7 Dec' 26),196,38,1796879513.0,0.0,0.3333333333333333,0.0,0.6666666666666666,0.0,-0.03125,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,"Does anyone have connections to the museum in Lahore? A Palestinian sister who works in preserving Palestinian heritage was invited as a guest, and they are withholding her items.",206,24,1796850827.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Young Pakistani medical resident ruining his career in the USA,17,14,1796883535.0,0.0,0.0,0.0,0.0,0.0,0.06000000000000001,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Anyone here who started over in their 40s?,12,8,1796890789.0,1.0,0.0,0.0,0.0,0.0,0.2125,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Is it normal or acceptable to ask someone their caste just because they’re Pakistani?,11,34,1796890811.0,0.0,0.0,0.0,0.0,0.0,0.02186147186147186,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,X Prime Minister imran khan,127,16,1796828894.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Vote for your favorite Pakistani Games or Discover new ones,5,2,1796885051.0,0.0,0.0,0.0,0.0,0.0,0.18181818181818182,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,"My mom is in icu, she needs youre dua",45,14,1796844341.0,0.0,0.5,0.0,0.5,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Post Without Letting Revealing Yourself,2,0,1796898609.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Unpopular opinion: therapy in Pakistan is just an unregulated ego trip with zero accountability,32,23,1796835143.0,0.0,0.0,0.0,0.0,0.0,-0.25,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Muhammad Amir met a celebrity today,1,0,1796902755.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Severe debilitating eczema,1,0,1796902459.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Current Scenario for Ali express,3,4,1796880412.0,0.0,0.0,0.0,0.0,0.0,-0.23333333333333328,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,"Meanwhile in Karachi, Rickshaw Your Love Life",7,2,1796862034.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Ahead of time,0,0,1796899705.0,0.0,0.0,0.0,0.0,0.0,-0.0034090909090909033,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,Ahead of time,1,2,1796899680.0,0.0,0.0,0.0,0.0,0.0,-0.0034090909090909033,lexicon
+2026-12-10T11:45:15Z,south_asia,pakistan,concert in karachi at dow?,0,0,1796894586.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,বন্দুকের মুখে সীমান্তে বাংলাদেশি তরুণীকে ধর্ষণ ভারতীয় পুলিশ কর্মকর্তার,35,7,1796891449.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,My little sister may have been groomed,22,9,1796893668.0,0.0,0.0,0.0,0.0,0.0,0.0031250000000000028,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,"Faded blood, unfading stains...",20,2,1796874852.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,"My mom is in icu, she needs your prayers",54,22,1796844458.0,0.0,0.5,0.0,0.5,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,মবের রাজ্য বাংলাদেশ। এভাবে আর কয়দিন?,16,2,1796867835.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,"For those using Minoxidil for 5/6 months, what kind of results have you noticed?",6,4,1796872545.0,1.0,0.0,0.0,0.0,0.0,0.2671717171717171,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,বাংলাদেশে জাভেদ আহমেদ গামিদির লিবারেল ঘরানার ইসলামিক চিন্তাধারার প্রসারের বিষয়টিকে কিভাবে দেখেন আপনারা?,2,11,1796887597.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,সাবাস বাংলাদেশ! বাংলাদেশের সেরা পররাষ্ট্র মন্ত্রী?,20,20,1796850456.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,"Bangladesh faces South Asia’s second lowest growth, highest inflation",2,1,1796893947.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,What is your opinion on the ban of hunting migratory birds in Bangladesh?,3,6,1796882477.0,0.0,0.0,1.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,Why Bangladesh’s ~$506B GDP headline is partly an illusion—and how an overvalued Taka (REER at 108.2) is squeezing our exports,7,9,1796862624.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,The killing of Biswajit Das,28,6,1796835689.0,0.0,0.5,0.0,0.5,0.0,0.0625,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,We are loving in the point.,11,9,1796852864.0,0.0,0.0,0.0,0.0,0.0,0.6,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,ফেসবুক বন্ধ হলে কি হবে?,2,2,1796899194.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,"Operation Uttoron, the KNF and India's Stake in the CHT Border Unrest",1,0,1796898268.0,1.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,"নতুন পাঠ্যবই: ‘স্বাধীনতার অন্যতম স্থপতি’ শেখ মুজিব, ‘ঘোষক’ জিয়াউর রহমান",1,2,1796895639.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,Is this a good argument regarding relationship with pakistan?,47,69,1796812432.0,1.0,0.0,0.0,0.0,0.0,0.44999999999999996,lexicon
+2026-12-10T11:45:15Z,south_asia,bangladesh,Looking for Unique Small Business Ideas in Bangladesh (Budget: 1 Lakh BDT),1,1,1796887947.0,0.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Why you should ALWAYS read every clause of your employment contract before signing (Learned the hard way),28,15,1796870649.0,0.0,0.0,0.0,0.0,1.0,0.023674242424242417,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Sudan Gurung had resigned so an investigation could be done fairly. But where is the report of that investigation?,17,11,1796876482.0,0.0,0.0,0.0,0.0,0.0,0.22499999999999998,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Woke up to two unauthorized eSewa web transfers (Rs. 1 & Rs. 500) with zero SMS OTPs,8,1,1796885496.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,"Nurses who studied Bsc. Nursing in Nepal, how was it?",3,0,1796901276.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Need help deciding Abt career,2,3,1796894714.0,0.0,0.0,0.0,0.0,0.0,-0.051851851851851864,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,What happened to ISPs being fined 50K for raising internet prices?,8,2,1796874667.0,0.0,0.0,0.0,0.0,0.0,-0.041666666666666664,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Can I recover an Ncell number after 1 year of inactivity?,2,3,1796898128.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,"Nepal Travel Advice - Pokhara, Mustang, Manang, KTM",2,3,1796890380.0,1.0,0.0,0.0,0.0,0.0,0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,What's one thing that makes your day better?,2,3,1796888738.0,1.0,0.0,0.0,0.0,0.0,0.6,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,advise needed for a family planning,1,1,1796899837.0,0.0,0.0,0.0,0.0,0.0,-0.08333333333333333,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,How do NRN citizens maintain their foreign national kids status in nepal ?,4,3,1796877291.0,0.0,0.0,0.0,0.0,0.0,0.24375000000000002,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Hero X-pulse 210 owners review needed,2,0,1796884673.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,What are the biggest challenges when booking home physiotherapy in Nepal?,2,0,1796881395.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Transferring between TU campuses in Bachelor 2nd year: has anyone done it?,3,4,1796872737.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,"Where in Kathmandu can I find cotton poplin, cotton voila, cotton linen fabrics?",2,0,1796880530.0,0.0,0.0,0.0,0.0,0.0,-0.07500000000000001,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Why Is Practical Training Important for Caregivers?,2,0,1796878836.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Has anybody noticed that the price in food delivery apps and the restaurant is different?,1,4,1796892122.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,nepal,Why are most nepali grocery product in Australia is indian?,12,12,1796832460.0,0.0,0.0,0.0,0.0,0.0,0.1814814814814815,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Look what I found guysss 😭,83,23,1796896053.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,This is the Beauty of Colombo ❤️,101,4,1796878927.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Some people were cracking it in the fit-on room next to me in TFS Nugegoda,26,8,1796897771.0,0.0,0.0,0.0,0.0,0.0,0.24000000000000005,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Should SLGov do something about the abandoned buildings in Colombo?,66,16,1796878206.0,0.0,0.0,0.0,0.0,1.0,0.20833333333333334,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Its over folks. Anti woke content hitting SL too.,20,11,1796897543.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Dealing with a harassing PHI,16,5,1796889656.0,0.0,0.0,0.0,0.0,0.0,-0.049999999999999996,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,"Won the DV lottery, but afraid to leave my good job—any advice?",60,52,1796851205.0,0.8,0.0,0.2,0.0,0.0,0.13999999999999999,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Dialog 5G vs. Mobitel 4G — Is anyone else getting slower speeds on 5G?,12,21,1796876701.0,0.0,0.0,0.0,0.0,1.0,0.13749999999999998,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,"First home we ever rented, and the landlord's side is making our exit as hard as possible. Looking for advice (Sri Lanka)",5,4,1796893500.0,0.0,0.0,0.0,0.0,1.0,0.1597222222222222,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Infosys signed as Master System Integrator for Rs. 32 b digital ID project,4,11,1796895980.0,0.0,0.0,0.0,0.0,0.0,0.16833333333333333,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Male therapist spa for women srilanka,3,1,1796900839.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Is there a Dean's list award ceremony at University of Moratuwa?,3,4,1796900201.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,SLT 4G  vs  AirFiber :  Is switching to AirFiber 200GB worth it? Looking for advice,3,1,1796894780.0,0.0,0.0,0.0,0.0,0.0,0.04999999999999999,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,What's going on with these Colombo commercial buildings being put up for sale?,7,2,1796876556.0,0.0,0.0,0.0,0.0,1.0,-0.1,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Anyone Else Getting Dialog Spam?,7,6,1796874706.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Glad to see this finally happen. But switch to what?,110,21,1796819723.0,1.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,"Wow, Colombo has changed quite drastically in 15 years",34,21,1796835195.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Are we weaker in the gym compared to races?,8,51,1796867540.0,0.0,0.0,0.0,0.0,0.0,0.06416666666666666,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,Any good lady psychiatrists for ADHD diagnosis in Colombo/Gampaha area,2,1,1796888178.0,1.0,0.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,south_asia,srilanka,What can I do with a HND in Electronic and electrical engineering,2,0,1796887891.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,"In UP, 2 Men Were Jailed For Gang Rape. 9 Years Later, Woman Says It Was A Dream",470,33,1796882768.0,0.0,0.0,0.0,0.0,0.0,0.025,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,"YESTERDAY'S INCIDENT IN KERALA TELLS US WHY THEY WANT TO PUSH THE AGENDA OF ""IZLOMOPHOBIA"". The ultimate getaway victim card.",263,5,1796884287.0,0.0,0.0,0.5,0.5,0.0,-0.14375,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,"Hoist Flag Inside Madurai Dargah, Not At Disputed Site: Top Court's Big Order",73,0,1796891872.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,IT minister Ashwini Vaishnaw shares India’s electronics manufacturing journey from 2014 to 2026,643,42,1796828498.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,E-rickshaw registrations fall 18%,33,6,1796873462.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,Indian lyricist Javed Akhtar Denied UAE Visa Despite Assurance He Would Not Discuss Religion,867,28,1796802295.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,Canada issues warning to Pakistan over transnational repression,45,0,1796851868.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,UK judge rules that man who helped photograph military bases in India and move explosives should be granted asylum,92,2,1796809256.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,"Greater Noida hospital Kept dead man on ventilator for 15 days, charged Rs 15 lakh, alleges family",1625,49,1796746997.0,0.0,0.0,0.0,1.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,"""Brown banana, curry masala"": Spanish commentators' racist digs at Gukesh shock chess world, countless people call for official apology",2351,58,1796719046.0,0.0,0.5,0.0,0.0,0.5,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,More videos of the Spanish Racist (with the face visible now) mocking Indians.,984,45,1796727353.0,0.0,1.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,India Rejects Bangladesh Politicians' Claims Over Chittagong Hill Unrest,92,2,1796764852.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,Congress signal to allies: Leadership backs Bihar unit on ending RJD ties,25,3,1796787726.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,Are the people of this subreddit not enraged by what happened in Ayodhya during Akhilesh Yadav's visit?,0,7,1796899397.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,Spanish commentator being racist to Indian on chesscom’s official World Championship stream is disgusting. Gukesh is a reigning world champion.,990,36,1796703475.0,0.5,0.5,0.0,0.0,0.0,-0.5,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,"Rahul Gandhi and the fine art of burning bridges - From the DMK's sense of betrayal to Supriya Sule's public humiliation, the delimitation vote has exposed a fundamental weakness in Congress politics.",97,2,1796739595.0,0.0,0.0,0.0,0.0,0.0,0.20833333333333334,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,How Can This Nation Strip Away The Conditioning of it's General Population treating Politicians as Some Larger than Life Figures? It is Undeniable that Politicians whether Modi or Rahul or anyone are actors disguised as public servants Yet People Treat them Like Gods and someone who is untouchable,99,28,1796721700.0,0.0,0.0,0.0,0.0,0.0,-0.2375,lexicon
+2026-12-10T11:45:15Z,south_asia,indiaSpeaks,The Rise Of The 'Outsider': Is Rahul Gandhi Giving Up On His Own Colleagues?,28,1,1796740458.0,0.0,0.0,0.0,0.0,0.0,0.6,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Honda's EV plans take a U-turn after $2.6 billion loss; CEO steps aside,118,65,1796877728.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Japan’s ‘first ramen restaurant’ reopens after 50 years,66,5,1796879243.0,0.0,0.0,0.0,0.0,1.0,0.25,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Yen Hits Lowest Level Since July After Fed Raises Interest Rates,113,10,1796853860.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,"Tokyo, Other Regions at Odds over How To Correct Tax Revenue Disparities",4,0,1796899262.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Japan's two largest airlines JAL and ANA report malfunctions at airports causing dozens of cancellations,252,8,1796803215.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Japan to stick with Eddie Jones as coach through 2027 Rugby World Cup,5,0,1796879639.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died,48,6,1796833748.0,0.0,0.0,0.0,1.0,0.0,-0.325,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Two dead at Japan dental clinic after reports of gunfire,207,7,1796794814.0,0.0,0.0,0.0,1.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Japan sets AI adoption targets for sectors facing labor shortages,60,48,1796794624.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,"Forbes Announces The 2026 World’s 100 Most Powerful Women List, With Sanae Takaichi Taking The No. 1 Spot",66,44,1796792672.0,0.0,0.0,0.0,0.0,0.0,0.4,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,"Japan improves on English learning in global ranking, but still lags behind",112,26,1796755959.0,0.0,0.0,0.0,0.0,0.0,0.011111111111111108,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,"Japan has reported around 600 million leaked records this year, so a Tokyo art student is ""leaking"" 600 million fake ones to make stolen data worthless",1225,39,1796696158.0,0.0,0.0,0.0,0.0,0.0,-0.25,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,"Unsimulated sex, eggs, and castration: Inside Japan’s notorious erotic film, ‘In the Realm of the Senses’",187,22,1796730610.0,0.0,0.0,0.0,0.0,0.0,0.7,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Kyoto green-lights Japan’s first dual-pricing bus fares to tackle overtourism,189,101,1796724390.0,0.0,0.0,0.0,0.0,1.0,0.024999999999999994,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Carcinogenic substances repeatedly detected in food products in Japan imported from China,277,35,1796705034.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Japanese Screenwriter and Game Creator Jun Maeda Dies at 52,88,0,1796719143.0,0.0,0.0,0.0,1.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Robot Dog for Scaring Off Bears Created by Researchers in Japan’s Akita City,21,2,1796743732.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Cyber attack derails Japan’s biggest IPO this year,18,0,1796740648.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,japan,Shizuoka Pref. considers charging for helicopter rescues on Mt. Fuji,108,16,1796700272.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,National Assembly passes impeachment motion against Chief Justice,17,8,1796896542.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,"Seoul's otters were thought extinct in the city after pollution and habitat loss; decades of river restoration later, researchers counted 27 in 2026, an 80% rise",49,9,1796873509.0,0.0,0.0,0.0,1.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Korean music recommendations that aren’t K-Pop,14,43,1796894043.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,"My mom just caught the ""Santa Bus"" edition of Ulsan Bus 723: These are the pictures she took and sent me.",1049,23,1796801759.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Man attempts self-immolation outside National Assembly building after opposing DPK's push to impeach chief justice,11,8,1796887315.0,0.0,1.0,0.0,0.0,0.0,0.025,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Lunit seeks FDA approval for AI-powered breast cancer risk prediction solution,2,1,1796885440.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,"AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand",8,0,1796871997.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Hyundai's 2-track self-driving bid risks losing control of software future,7,1,1796872460.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Bus Meme 6 (Ulsan's Rare Buses) - Buses going to Gyeongju via Bonggye,36,4,1796821299.0,0.0,0.0,0.0,0.0,1.0,0.3,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Musinsa and Olive Young clash over alleged interference with brand partnerships,0,1,1796885700.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Star Alliance flyers on Asiana: What to watch for as Korean Air takes over,22,3,1796821396.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,"Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence",952,106,1796746497.0,0.0,1.0,0.0,0.0,0.0,-0.13333333333333333,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Looking for a South Korean puzzle game,7,3,1796842007.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,"On this day 10 years ago, the National Assembly voted to impeach President Park Geun-hye",63,2,1796797931.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,Police Arrest 33 Chinese Nationals Over Fake Refugee Filings,78,6,1796788551.0,0.0,0.0,0.0,0.0,0.0,-0.18333333333333335,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,"North Korea launches ballistic missiles towards sea, Seoul's military says",7,1,1796835238.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,east_asia,korea,1박2일 시즌3 help,5,2,1796835703.0,0.0,0.0,0.0,0.0,0.0,0.20142857142857143,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Are Chinese women programmed to discuss money and weighty matters as late in the day as possible?,78,104,1796876491.0,0.0,0.0,0.0,0.0,0.0,0.018750000000000003,lexicon
+2026-12-10T11:45:15Z,east_asia,china,House passes bill to ban Chinese vehicles in the U.S. through at least 2042,71,89,1796867595.0,0.0,0.0,1.0,0.0,0.0,-0.15,lexicon
+2026-12-10T11:45:15Z,east_asia,china,"Brooklyn chef's mother hasn’t been told he died after subway attack, family lawyer says",53,8,1796837953.0,0.0,0.5,0.0,0.5,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,china,China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show,3,4,1796879310.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,china,‘Is it because I am a Chinese woman?’: Passenger questions removal from first class,1508,231,1796756458.0,0.0,0.0,0.0,0.0,1.0,0.125,lexicon
+2026-12-10T11:45:15Z,east_asia,china,China’s Censors Tackle Billionaire Romance and Other ‘Vulgar’ Microdrama Tropes,6,1,1796857323.0,0.0,0.0,0.0,0.0,0.0,-0.4125,lexicon
+2026-12-10T11:45:15Z,east_asia,china,"I witnessed rabbits being kicked and thrown into a bin at Taiping Lake International Ecotourism Resort, Yunnan",34,11,1796809361.0,0.0,0.0,0.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,east_asia,china,"Two Deadly Train Attacks, Two Different Responses From Beijing",0,10,1796877125.0,0.0,1.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,east_asia,china,"China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",0,4,1796877031.0,0.0,0.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Looking for language exchange partner,3,15,1796850105.0,0.0,0.0,0.0,0.0,0.0,0.08333333333333333,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Need help with chinese traditions,0,5,1796860982.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Can I bring melatonin gummies on the airplane from the United States to HK?,1,4,1796841311.0,0.0,0.0,0.0,0.0,0.0,0.02878787878787879,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Xi an international studies university,1,1,1796840759.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Chinese J-10 fighter aborts landing moments before touchdown at Zhuhai air show,21,7,1796781574.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,china,"Do most Chinese make an effort to forget their painful memories and do most succeed in blocking them out? If so, does it tend to be practically rather than philosophically motivated? Welcome responses from both Chinese and those with intimate knowledge of Chinese habits of mind?",1,6,1796839331.0,0.0,0.0,0.0,0.0,0.0,0.14444444444444446,lexicon
+2026-12-10T11:45:15Z,east_asia,china,Why China’s Electric Cars Are So Popular in Europe,11,5,1796796944.0,0.0,0.0,0.0,0.0,0.0,0.6,lexicon
+2026-12-10T11:45:15Z,east_asia,china,"Dutch tech group calls for joint EU response, dialogue with China to block US Match Act",10,5,1796790029.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,china,‘I thought I was in control’: An AI founder learns what happens when you delegate too much,46,5,1796756125.0,0.0,0.0,0.0,1.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,The cheapest hourly-rate hotels in Hong Kong,84,22,1796867875.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,警不展示編號被裁違人權法　政府上訴：踏浪者行動未結束　仍存「起底」憂慮,3,0,1796901882.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,I love this city,257,15,1796807842.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,Hong Kong Fun but Authentic Birthday Dinner,7,7,1796878824.0,1.0,0.0,0.0,0.0,0.0,0.2625,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,Ocean Park deficit widens 40 percent to $385m as attendance and revenue fall,110,51,1796814011.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,"Over a dozen groups call for Hong Kong heat action plan after study links over 3,000 deaths to high temperatures",28,6,1796812541.0,0.0,0.0,0.0,0.0,0.0,0.13,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,"16,000 affected by plagiarism checker Turnitin breach across 4 Hong Kong schools",20,1,1796816090.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,"Realistically, what are my chances of getting an internal transfer to Hong Kong?",0,7,1796886409.0,0.0,0.0,0.0,0.0,0.0,0.0625,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,Has anyone tried this CMHK offering? For AI apps could be very helpful.,0,6,1796898482.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,Police escort man away after confrontation over covert photos at Wang Fuk Court owners' meeting,32,6,1796798891.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,Meta Muse launched in Hong Kong today,0,5,1796891944.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,宏福苑業主大會｜最後會議　不滿合安無溝通　業主持票離場　已售業權街坊被拒入場　懷疑偷拍男被警帶走,1,0,1796817708.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,內地生被控假冒公安串謀詐騙　兩事主：曾展示「公安證」　警搜出「保密令」,1,2,1796808139.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,At least 10 injured after KMB bus collides with broken-down van in Tseung Kwan O,31,8,1796729337.0,0.0,0.0,0.0,0.0,0.0,-0.28518518518518515,lexicon
+2026-12-10T11:45:15Z,east_asia,hongkong,Unfairly terminated as a IT PM at a HK bank right after securing HKMA project approval — how do I explain this to recruiters?,0,15,1796829388.0,0.0,0.0,0.0,0.0,0.0,-0.004761904761904763,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Whats really going on here?,106,40,1796884035.0,0.0,0.0,0.0,0.0,0.0,0.19444444444444442,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Taiwan records 35th consecutive month of population decline,39,25,1796892023.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Do Mandarin learners have any interest in learning Bopomo (Zhuyin)?,42,85,1796875024.0,0.0,0.0,0.0,0.0,0.0,0.025,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Taiwan reservist receives jail term for cosmetic surgery trip to China,15,0,1796884157.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,河樂廣場 - The Spring,6,2,1796898993.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Taxi scam at Alishan Mountains,10,7,1796872817.0,0.0,1.0,0.0,0.0,0.0,-0.17380952380952383,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,"New South African customs system lists ‘Taiwan, China’",15,13,1796858557.0,0.0,0.0,0.0,0.0,0.0,0.06818181818181818,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,"2026 will be the first year in Taiwan's history that the number of births falls below 100,000, unless a miracle happens in December.",99,165,1796820579.0,0.0,0.0,0.0,0.0,1.0,0.25,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Vegan/Vegetarian snacks that I can take home as souvenirs,4,9,1796876951.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,"Some shots from my 3 days in Taipei, a few weeks back.",107,4,1796811760.0,1.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Taiwanese tea appreciation course reviews,5,4,1796866108.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,"Got spooked in Taichung, Need suggestions",1,13,1796893597.0,1.0,0.0,0.0,0.0,0.0,0.23333333333333336,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,Tell me you love Taiwanese food without telling me you love Taiwanese food.,290,86,1796777703.0,1.0,0.0,0.0,0.0,0.0,0.07500000000000001,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,I have 3 days to explore the east coast of taiwan. How should I go about it?,1,7,1796870970.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,taiwan,What is this group I saw on the beach near NSYSU in Kaohsiung? (在中山大學海邊）,91,48,1796780844.0,0.0,0.0,0.0,0.0,0.0,0.06277777777777778,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"Two dead, one injured in Sentosa swimming tragedy after friends attempt rescue",277,64,1796884927.0,0.0,0.0,0.0,1.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Man argues he should get more in divorce because wife lost $1.4m to scammers,187,41,1796886609.0,0.0,0.0,0.0,1.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Cybersecurity incident at Changi Airport,126,52,1796894222.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",93,38,1796885633.0,0.0,0.0,0.0,0.0,0.0,0.10555555555555556,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"Fallen tree along Rail Corridor, near Buona Vista",38,10,1796897539.0,0.0,0.0,0.0,0.0,0.0,0.275,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Disposable Drink Container Review 1: Koufu Hot Beverage,77,19,1796881694.0,0.0,0.0,0.0,0.0,0.0,0.191025641025641,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",30,18,1796898915.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",186,151,1796859483.0,0.0,0.0,0.0,0.0,0.0,0.11666666666666668,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Hougang restaurant accused of misusing celebrities' images to promote ginger duck,78,23,1796869933.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",108,16,1796860652.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"EVs, plug-in hybrids to get dark blue licence plates from March 2027",43,42,1796873801.0,0.0,0.0,0.0,0.0,0.0,-0.075,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Singapore envoy to Malaysia testifies in KL court over clinic robbery that left him injured,10,2,1796900633.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Is Jakarta on the brink of a full-blown trade war with Singapore?,46,37,1796860380.0,0.0,1.0,0.0,0.0,0.0,0.35,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Actor-comedian Suhaimi Yusof opens Thai fusion restaurant with live Malay music in Bras Basah,35,11,1796861869.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,CNA Explains: Tenant not paying rent? Why landlords can’t just change the locks and what they can do instead,26,10,1796860603.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"How comics legend Frank Miller spent his last days in Singapore, including an interview with ST",134,8,1796825372.0,0.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,"S'pore woman, 62, transfers S$5,000 to recycled number of friend's daughter, turns out PayNow account still linked to previous owner's",119,38,1796825957.0,0.0,0.0,0.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Singapore to review regulatory frameworks amid privacy concerns over smart glasses,66,9,1796833731.0,0.0,0.0,0.0,0.0,0.0,0.21428571428571427,lexicon
+2026-12-10T11:45:15Z,east_asia,singapore,Singapore Exchange Aims to Start Prediction Market in Asia First,101,46,1796808008.0,0.0,0.0,0.0,0.0,1.0,-0.03749999999999999,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,What is this INC Philippines? I understand it's a religious movement but why do people call it a cult? Is it a cult?,672,177,1796888162.0,0.0,0.0,0.0,0.0,0.0,0.18250000000000002,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Paws files case over Malabon easter dove cruelty,592,98,1796883799.0,0.0,0.0,0.0,0.0,0.0,-0.2333333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Hataw Pilipinas stomping again,608,103,1796878831.0,0.0,0.0,0.0,0.0,0.0,0.008333333333333318,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,61% say VP Sara Duterte failed to give clear answers on key issues,314,36,1796889733.0,0.0,0.0,0.0,0.0,0.0,-0.13333333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,I think the SC should slap Jack Argota for indirect contempt,882,134,1796862431.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,"Ang Merry Christmas ay ma-convict yung anak, ma-convict yung tatay.” Activist ‘running priest’ Fr. Robert Reyes stated in an interview on Wednesday,",693,36,1796866486.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Robin Padilla Introduces AI Spokesperson Modeled After His Mother,177,157,1796890669.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,I thought INC was laying low for a while. Guess I spoke too soon. They’re at it again,151,36,1796886630.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,"Bank accounts ni VP Sara, tutugma sa SALN kapag inalis ang hindi sa kaniya - Panelo",101,94,1796891743.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,"Pastor, nagagalit kasi maliit lang offering ng members",1180,426,1796833465.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Korea Aerospace Industries (KAI) is pursuing a contract to export 12 units of KF-21 Boramae to the Philippine Air Force.,62,7,1796889182.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Kinumpirma ni Interior Secretary Jonvic Remulla na nakatakda na siyang bumaba sa kaniyang puwesto sa Oktubre ng susunod na taon at bumalik sa Cavite,133,177,1796874545.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,"‘LAHAT NG GALING KO, INILABAS KO NA SA DILG’ Sinabi ni DILG Secretary Jonvic Remulla na naibuhos na niya ang lahat ng kaniyang makakaya sa kagawaran nang tanungin kung paano siya nakapagpasya na hindi muna tumakbo sa pagka-pangulo. Kabilang sa mga binanggit niyang naging pagsisikap niya sa DILG",50,163,1796890805.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,"Congratulations to Alex Eala: #YearInSearch 2026’s Top Trending Searched Female Personality, #2 Overall, and #4 in Sports! 🎾",58,0,1796884007.0,1.0,0.0,0.0,0.0,0.0,0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,'NAPAKADALING GUMAWA NG ISTORYA' Senator JV Ejercito rejected allegations that senators were offered ₱3 billion each in exchange for voting to convict Vice President Sara Duterte in her impeachment trial.,97,22,1796871884.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Manila student dies after tourist slashes throat,720,85,1796832282.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,Official Google #YearInSearch 2026 Philippines,20,6,1796900623.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,philippines,"BONG GO CALLS FOR UNITY AMID SENATE TENSIONS: ‘BATI NA TAYONG LAHAT’ Sen. Christopher “Bong” Go called on his fellow senators to set aside their disagreements as Christmas approaches. 'Mr. President, pahinga muna tayo sa away. Bati na tayong lahat. Christmas ngayon.'",53,80,1796880995.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,"""Indonesian with internalized racism"" starter pack",1051,283,1796867805.0,0.0,0.0,0.0,0.0,0.0,0.30277777777777776,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Average redditor here be like :,311,194,1796889208.0,0.0,0.0,0.0,0.0,0.0,-0.15,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Mengapa Indonesia Sulit Mengembangkan IP Sendiri??,110,86,1796896357.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Rp 5.64 T hasil batu bara diduga disimpan di luar negeri,345,67,1796873095.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,an iq too high?,294,24,1796871879.0,1.0,0.0,0.0,0.0,0.0,0.20500000000000002,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Pororo pun tak sanggup,130,9,1796880537.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,"Indonesia is truly the ""mid"" country",97,43,1796885510.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Dilengserkan oleh momen gaya,165,40,1796872150.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Ini tentang kucing kan atau ownernya Bo,281,35,1796854088.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,"Bank Dunia Soroti Kualitas Kerja RI, Hanya 55 Persen Lulusan Kuliah Bergaji di Atas Rp 2,5 Juta",95,40,1796873324.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Apa essentials premium/high end/luxurious dengan harga mahal yang worth getting sampai gak mau downgrade/turun ke versi murahnya?,28,125,1796897087.0,0.0,0.0,0.0,0.0,0.0,0.22999999999999998,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,apa pendidikan terakhir para komodos? (terinspirasi dari pidato pak presiden),25,44,1796895322.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Menurut komodos kapan seseorang mesti ke psikolog?,42,54,1796879057.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,[Telat Sehari] Kenapa sih orang korupsi?,69,114,1796866098.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Kabupaten/Kota dengan SDM Termaju di Setiap Region Indonesia 2026 (Berdasarkan Indeks Pembangunan Manusia),40,52,1796871714.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,Sugar went poof in your area?,21,35,1796878801.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,indonesia,"SBY Bicara Tak Ajukan AHY Jadi Cawapres Prabowo, Sebut Prinsip Dua Matahari",16,9,1796884377.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Starting next year TnG gonna charge every transaction,450,148,1796876685.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,SK hynix to Build Major Back-End Facility in Malaysia,89,21,1796888123.0,1.0,0.0,0.0,0.0,0.0,0.2125,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,"Sneak peak of Kuching ART, soon to have its pilot run in the 1st quarter of 2027 for Rembus-Northbank section.",47,14,1796898255.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Need type A cat blood donor,171,13,1796871502.0,1.0,0.0,0.0,0.0,0.0,0.2333333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,"Malay Runner Graduates At 39, Backed By Chinese Mentor For 15 Years",94,5,1796883061.0,1.0,0.0,0.0,0.0,0.0,0.03333333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,The Gardens Mall confirms incident involving visitor after viral footage appears,51,23,1796894095.0,0.0,0.0,0.0,0.0,0.0,0.13333333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Chow announces phase-out of Umno political appointments in Penang from year-end,52,9,1796889167.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Too big to fail? Putrajaya draws the line on AirAsia’s US$1.2b lifeline,31,23,1796897177.0,0.0,0.0,0.0,0.0,0.0,-0.25,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Health ministry says it rejected firm’s request to extend ambulance contract,74,24,1796869409.0,0.0,0.0,0.0,0.0,0.0,-0.35,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,"Malaysia’s homeownership rate of 78pc beats UK, US and Germany, says Nga",22,17,1796892773.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,TUDM-linked drug probe: Suspected mastermind arrested in Indonesia,26,8,1796886747.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Bank of China Group to provide 120 bil yuan financing support to Malaysia over five years,33,29,1796881959.0,0.0,0.0,0.0,0.0,0.0,-0.15,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,The power of monarch.,72,85,1796860750.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,"57 rubella cases reported in Gombak educational institution outbreak, says Selangor Health Dept",35,10,1796874030.0,0.0,0.0,1.0,0.0,0.0,0.125,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,"More than 100,000 ECRL tickets sold, 30pc economy class discount still open",36,2,1796869289.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Top 10 MPs who skipped parliament session,683,60,1796810786.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,Malaysia said to grant US request on AI project to counter China — Bloomberg,31,12,1796869691.0,0.0,0.0,0.0,0.0,0.0,-0.18125,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,malaysia,KL foodies can soon hop on ECRL for ‘nasi kerabu’ and ‘akok’ in Kelantan,11,10,1796884355.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Bunnings cyber attack: 70,000 customers and suppliers exposed",1924,759,1796887173.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat,1151,239,1796884872.0,0.0,0.5,0.5,0.0,0.0,-0.06666666666666667,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Cyber Security Incident - Regional Australia Bank,526,205,1796892779.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Australians are sick and tired of handing over data to companies that can’t be trusted. It’s time for tougher penalties | Justin Warren,3278,382,1796856606.0,0.0,0.0,0.0,0.0,0.0,-0.4035714285714286,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Exclusive: 4Cyte Pathology investigating data breach, hacker claims lab data exposed",391,105,1796893098.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Crown announced a security breach affecting about 10,000 guests.",310,58,1796891957.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Queensland Department of Justice cyberattack: Government investigates data breach after malicious actor gains access,259,81,1796893055.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Critical vulnerability in Microsoft framework, Australia's cyber intelligence agency says",335,103,1796883658.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Woolworths told investors of 'robust' cyber security testing before attack shut down,727,143,1796863065.0,0.0,1.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Banks, corporations called to emergency briefing with Australian Signals Directorate",699,162,1796862239.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Cyber security incident at Albury Wodonga Health,349,74,1796873514.0,1.0,0.0,0.0,0.0,0.0,-0.15833333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Monash IVF hacker threatens to release patient details, amid Australian extortion spree",203,28,1796883395.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Aus Post now requires a recipient’s email address and phone number for Parcel Locker deliveries (passive data leak),231,52,1796879339.0,0.0,0.0,0.0,0.0,0.0,0.225,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"Global climate pollution is rising, and Australian coal and gas giants are largely to blame",116,21,1796889212.0,0.0,0.0,0.0,0.0,0.0,0.17857142857142858,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,"More kids on Instagram and TikTok than before Australia's social media ban, survey shows",97,19,1796888274.0,0.0,0.0,1.0,0.0,0.0,0.26666666666666666,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Will anyone ever sign up for a rewards program again?,55,61,1796896476.0,0.0,1.0,0.0,0.0,0.0,-0.09375,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Woolworths shoppers hit by scam emails as experts call for stronger data protection,521,77,1796847779.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,4WD Supacentre's turn,324,86,1796855426.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,australia,Beer Snake Cop Chase At The Perth Test,3225,253,1796810708.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,We’ve been exposed,1378,97,1796876597.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,"To: Parents, From: Teachers",876,100,1796881933.0,0.0,0.0,0.0,0.0,0.0,0.225,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,"They ‘broke our electoral system’, says Chris Hipkins",345,335,1796866167.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Bunnings hit by cyber attack,67,20,1796892184.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Had to draw this dancer after seeing RNZB’s most recent production 🥹,96,15,1796885412.0,0.0,0.0,0.0,0.0,0.0,0.125,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,"Primary school camp (Stoke School, Nelson) cut short after parent allegedly caught watching Year 6 girls shower",264,121,1796864990.0,0.0,0.0,0.0,0.0,0.0,0.10000000000000002,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Public sector bosses called to emergency briefing over growing cyber threats,133,69,1796873869.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,"Crown Law hacked in cyber attack, confidential legal advice accessed",107,70,1796876099.0,0.0,1.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Ex-cop who viewed child sex abuse material on work phone avoids conviction,70,30,1796883237.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Net migration gain more than doubled in October year,105,301,1796867652.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,*Team 10 pin bowing Xmas party* Anyone else just think it's the worst option of all work Xmas parties?,45,100,1796883744.0,0.0,0.0,0.0,0.0,0.0,-0.5166666666666666,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,"Interest in NZ data centre development surges as Transpower fields inquiries covering 6,000MW in connections",74,115,1796874763.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Chemist Warehouse website also just went down.,30,15,1796884482.0,0.0,0.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Te Rīpeka o Ōtautahi (The Cross of Christchurch)!,24,10,1796889561.0,1.0,0.0,0.0,0.0,0.0,0.425,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,OFX cybersecurity incident,20,8,1796887656.0,0.0,0.0,0.0,0.0,0.0,-0.004166666666666652,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,Explainer: Why a major new report says smoking cannabis 'probably' causes cancer,84,268,1796856098.0,0.0,0.0,0.0,0.0,0.0,0.09943181818181818,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,newzealand,"Opportunity has had 'several' meetings with National, leader pleased with progress",98,128,1796852202.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,"Mappa dell'Impero Tonga al suo apice, 1200 d.C.",1,0,1793273621.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Mama does it again,2,0,1770179385.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Does anyone know if any researchers in the Pacific received the Trump DEI questionnaire?,1,0,1743657153.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,"A group of law students at a university in Vanuatu has initiated a landmark case that could significantly influence future climate negotiations.
+What started as a classroom exercise in the Pacific is now set to be heard in the International Court of Justice.",2,0,1733090335.0,0.0,0.0,0.0,0.0,0.0,0.125,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,"“Warily eyeing China’s Pacific influence, US talks up US$7.1 billion in aid”",2,0,1711602946.0,0.0,0.0,0.0,0.0,0.0,-0.5,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Asia-Pacific countries are trying to beat inflation and cost-of-living pressures — but are they winning the fight?,1,1,1710131821.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Worries over seafood safety mount as Japan releases Fukushima water into the Pacific,1,0,1704141173.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Definition for Western Pacific,1,0,1700073121.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Pacific yet to receive US aid promised by President Biden,2,0,1696206306.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,U.S. and Republic of Palau sign agreement to strengthen ties with new chapter in maritime security and stewardship,1,0,1693843207.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Glorious Day and Sounds of the Ocean,1,0,1691976866.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,"Newport Oregon, May 14, 2023 it was 80° out today￼￼",2,0,1684104742.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Today was an incredible beautiful day on the Oregon coast ☀️🏖️🩳￼,3,0,1684026487.0,1.0,0.0,0.0,0.0,0.0,0.875,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,King tides on the Oregon coast￼ 🌊,3,0,1674417813.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,Newport Oregon ocean views on views Pacific Wonderland compilation,4,0,1673754479.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,I made a Twitter account for the Pacific Ocean. How do you like it so far?,2,1,1660959568.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,"Japanese Man, 83, Ready For More After Crossing The Pacific Ocean Solo",3,0,1654427047.0,0.0,0.0,0.0,0.0,0.0,0.2333333333333333,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,"Fiji’s decision to join the Indo-Pacific Economic Framework for Prosperity (IPEF), first in Pacific Islands 'United States thanks Prime Minister Bainimarama, and we look forward to deepening our partnership for the benefit of our countries'",2,0,1653695834.0,0.0,0.0,0.0,0.0,1.0,0.21666666666666667,lexicon
+2026-12-10T11:45:15Z,se_asia_oceania,pacific,PNG and Bougainville sign key covenant to usher in referendum results: Bougainville's quest for independence from Papua New Guinea is inching closer with both governments endorsing a key document last Friday,3,0,1651794553.0,0.0,0.0,0.0,0.0,0.0,0.03409090909090909,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Visiting Iraq for a week,1,0,1796672829.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,I made a free web app for learning Gulf Arabic (Khaleeji). Would love feedback.,1,0,1796551602.0,1.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,U.S. Moves to Cut Off United Bank Limited UAE Over Iran Shadow Banking,1,0,1796492627.0,0.0,0.0,0.0,0.0,0.0,-0.07142857142857142,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Damascus Walking Tour 4K 🌸 | November 2026 | جولة في سوق الحمدية والاموي يوم الجمعة,1,0,1796315972.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"UNRWA has become a 'war target’, says agency's former head",1,0,1796289790.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"In Hiding, Activist Sepideh Gholian Refuses To Leave Iran -- Or Stay Silent",1,0,1795838765.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Damascus Walking Tour 4K 🌸 | November 2026 | جولة في وسط الشام,1,0,1795613808.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Ahmed Gadalla and Europe's Changing Steel Geography: Could Libya Become a Mediterranean Industrial Partner?,1,0,1795508180.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"Grief for a Dream — A poem about Iraq, identity, and losing a childhood dream",1,0,1795484330.0,0.0,0.0,0.0,1.0,0.0,-0.8,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"Russian warship struck by suspected Ukrainian sea drones at Benghazi naval base, Libyan officials say",2,0,1795388110.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Take Our Anonymous Survey!,1,0,1795400303.0,0.0,0.0,0.0,0.0,0.0,-0.008333333333333331,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Iran’s Supreme Court Upholds Death Sentences of two protesters,1,0,1795389275.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Overview of Middle Eastern Geopolitics,2,1,1795127395.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"السياسي العراقي فائق الشيخ علي: العودة للحرب ""واردة"".. وممارسات إيران بالمنطقة ""عدوان""",1,0,1795097304.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"I analyzed 93,929 job listings in 11 MENA countries. In the UAE 1 in 8 shows a salary; in Morocco, 8 out of 5,753 do",2,1,1794773377.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,"Iran War Updates: Trump touts imminent decision on new U.S. strikes, keeping up threats, but also diplomacy",1,1,1794000709.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Damascus Walking Tour 4K 🌸 | November 2026 | اخيرا افتتاح التكية السليمانية بعد سنوات من الاغلاق,1,0,1793898156.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,MiddleEast,Medieval Arabic Manuscripts Reveal Hidden History of Islamic Scholarship - Medievalists.net,1,0,1793834348.0,0.0,0.0,0.0,0.0,1.0,-0.05555555555555555,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,"Drop Site’s Julian Andreone asked senators whether they consider the US blockade on Iranian ports in the Strait of Hormuz to be an act of war, as international law defines blockades to be, and whether they would vote for any funding bill that included spending supporting that blockade.",27,2,1796873892.0,0.0,1.0,0.0,0.0,0.0,0.125,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Craig Murray has shared a video showing him smoking shisha at Iran’s port of Bandar Abbas,50,4,1796846479.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Yemen Has the Right to Defend Itself,36,2,1796825995.0,0.0,0.0,0.0,0.0,0.0,0.2857142857142857,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Iran’s 'Mutual Assured Destruction' Warning to Trump & U.S. | Prof. Moha...,4,1,1796849635.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,"Frank Miller, virulently racist and Islamophobic comic artist that disparaged Iranians with 300, has passed.",157,32,1796776397.0,0.0,0.5,0.0,0.5,0.0,-0.08928571428571429,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,"A magnificent performance by the Isfahan Women’s Choir, the largest choir in Iran, at the Jondi Shapour Library Hall in Tehran. The beautiful patriotic song ""Ey Iran"" was among the choir’s memorable performances at this concert.",77,5,1796778011.0,1.0,0.0,0.0,0.0,0.0,0.38055555555555554,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Everybody forgot about the submarines,53,4,1796780876.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Grok is Muslim,104,25,1796722261.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,How do I send a gift?,2,0,1796756742.0,0.0,0.0,0.0,0.0,0.0,-0.08787878787878789,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Tucker Carlson interviews Iran’s Foreign Minister Abbas Araghchi,35,3,1796683114.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Looking for english tutor in Tehran,6,8,1796679460.0,1.0,0.0,0.0,0.0,0.0,0.16717171717171717,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Iran Survived the U.S. & Israel—Here’s What Happens Next | Sina Azodi,5,0,1796677293.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,سؤال درباره پناهگاه‌های زنان در ایران,14,3,1796604742.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Made a little film about Isfahan wall,11,2,1796587037.0,1.0,0.0,0.0,0.0,0.0,0.46562499999999996,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,Babolsar #flying #sea,1,1,1796583331.0,1.0,0.0,0.0,0.0,0.0,0.43333333333333335,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,"The Iran War Could End — If Democrats Choose to End It. Right now, Democrats have an opportunity to block funding for the Iran War and deliver on the clear antiwar message voters sent in the midterms. The question is whether they will take it.",47,15,1796403918.0,0.0,1.0,0.0,0.0,0.0,0.19285714285714287,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,"5 Syrian officers were killed, most of them part of the Republican Guard, in KSA",104,5,1796382354.0,0.0,1.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,iran,"Larry Johnson: ""WWIII Has Already Started"" — Russia's Nuclear Warning & ...",9,1,1796411807.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Eisenkot accuses Netanyahu of ‘fueling hatred’ on eve of Knesset vote on government,108,16,1796850284.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,"Tmrw presentation, I need remarkable and serious sources that Israel is doing no genocide.",8,13,1796899102.0,0.0,1.0,0.0,0.0,0.0,0.2733333333333333,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,ChatGPT saves man after spotting stroke symptoms during conversation about his computer,61,3,1796852847.0,0.0,0.0,0.0,0.0,1.0,0.0375,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Israel's unseen defenders: Herzog honors 12 outstanding Mossad employees,73,2,1796849004.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,If all goes well tomorrow - Eisenkot is going to be the FIRST mizrahi prime minister of israel.,221,49,1796823346.0,0.0,0.0,0.0,0.0,1.0,0.03409090909090909,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,"Yashar inks coalition deal with UTJ, greatly boosting Eisenkot’s prospects of ousting Netanyahu",18,12,1796871980.0,0.0,0.0,0.0,0.0,0.0,0.11047619047619048,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Hundreds of Netanyahu supporters gather near Knesset to protest against 'government of terrorists',65,55,1796840389.0,0.0,1.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,"Today marks the day the first intifada started, and changed the conflict forever. The Palestinians, frustrated after being abandoned by both Egypt and Jordan, began riots which quickly turned to violence and terror. Mosab Hassan Yousef recalls the reality before then.",242,8,1796814636.0,0.0,0.5,0.25,0.0,0.25,-0.03888888888888888,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,"In major breakthrough, Eisenkot’s Yashar inks coalition deal with UTJ, breaking Netanyahu’s long-standing political bloc",152,63,1796821835.0,0.5,0.0,0.0,0.0,0.5,0.004166666666666666,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,"Knesset repeals Netanyahu government’s judicial selection overhaul as UTJ, Bennett skip vote",61,6,1796837355.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Haruv Reconnaissance Unit raids Hezbollah commander's home,28,0,1796851166.0,0.5,0.0,0.5,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Do Israeli citizens see Gaza as a part of Israel?,23,64,1796848658.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Rafael turns to India as defense manufacturing moves closer to its overseas customers,40,1,1796833574.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Why is academia so one-sided?,201,50,1796799507.0,0.0,0.0,0.0,0.0,0.0,0.025000000000000005,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,"Today in history The First Intifada began: With the PLO refusing to recognize Israel & Palestinians abandoned by their ""friends"" Egypt & Jordan, riots escalated into years of terror & violence. The Palestinians also lynched nearly as many of their own as IDF counter-terrorism operations eliminated",104,1,1796810090.0,0.0,0.4,0.2,0.0,0.4,0.42000000000000004,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss,30,2,1796832829.0,0.0,0.0,1.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,Nvidia’s Mellanox acquisition came with a secret pledge to China involving Israeli technology,13,3,1796837403.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,So called 'modern Zionism',51,9,1796810669.0,0.0,0.0,0.0,0.0,0.0,-0.02619047619047618,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,israel,October 7th: The Evidence of Sexual Violence – What the Independent Civil Commission Found (Disturbing content),182,22,1796780561.0,0.0,1.0,0.0,0.0,0.0,0.049999999999999996,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Pictures I took at Beirut Inferno 2026 (Local Lebanese Metal Festival),72,6,1796890548.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Lebanon but its a horror game (WIP) a project I've been working on,25,4,1796894412.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Books should be written about the generational downfall of hezb.,18,6,1796896612.0,0.0,0.0,0.0,0.0,0.0,0.20000000000000004,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,For the hate thats being cooked,10,16,1796899626.0,0.0,1.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Airport pick ups during this time,17,3,1796889335.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Top Iranian security official Mohsen Rezaï : We do not accept the disarmement of Hezbollah in Lebanon. They are simply defending the people of Lebanon against Zionism,38,24,1796850745.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Hezbollah supporters assault a mother and her kids and destroy her car,223,92,1796813305.0,0.0,1.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Are they doing something today?,7,14,1796879237.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Not the right time 961news,31,24,1796838419.0,0.0,0.0,0.0,0.0,0.0,0.2857142857142857,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Is there anyone studying in Georgia that could help?,1,0,1796903035.0,0.0,0.0,0.0,0.0,1.0,0.08333333333333333,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Haykal needs to step down NOW !,59,26,1796818507.0,0.0,0.0,0.0,0.0,0.0,-0.30423280423280424,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,"Considering what Hzb rioters have done do army personel since the start of the riots, do you believe that the LAF should be allowed to use live rounds against them?",5,37,1796858104.0,0.0,1.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,is anyone else having issues with Discord loading messages?,11,15,1796845932.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,"Opinion poll by sex, age and religion on Homosexuality criminalization law",36,44,1796821724.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,مناصرو الحزب يحطمون كاميرات المراقبة في برج المر في بيروت,49,30,1796812202.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,lebanon,Name a country where an illegal organization protests to have explosives returned that were seized by the authorities. Out of curiosity,90,20,1796796733.0,0.5,0.5,0.0,0.0,0.0,0.06666666666666665,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Children of Blood and Bone premiere cast didn’t disappoint 💚,176,22,1796874354.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Tinubu Wrapped 2026,27,13,1796866117.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Expensive Public Opinions,3,4,1796900695.0,0.0,0.0,0.0,0.0,0.0,-0.25,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Tinubu's administration is determined to kill democracy in Nigeria.,11,14,1796865037.0,0.0,1.0,0.0,0.0,0.0,0.09375,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Egypt increases fuel price for the second time this year. How does this compare to Nigeria after subsidy removal?,1,0,1796902755.0,0.0,0.0,0.0,0.0,0.0,-0.056249999999999994,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,"Tinubu arrived in the US after a presidential invitation, but no US official received him?",1,0,1796902546.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Your 12 month deposit paid 9.48% in October. The one year Treasury bill paid 16.99% last week. Inflation was 14.06%.,2,0,1796887244.0,0.0,0.0,0.0,0.0,1.0,0.2833333333333333,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Help Equip a Nigerian Game Designer With a Laptop to Keep Building His Game,7,4,1796864424.0,0.0,0.0,0.0,0.0,0.0,-0.05714285714285716,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Nigeria's President Signs Law to Create State Police,6,6,1796861935.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Invited to a christmas diner. What should i   do?,1,8,1796890815.0,0.0,0.0,0.0,0.0,1.0,0.125,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,We can’t keep saying that Nigerians are bad people.,68,23,1796796045.0,0.0,0.0,0.0,0.0,0.0,-0.6999999999999998,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Tinubu has a reputation,5,1,1796846817.0,1.0,0.0,0.0,0.0,0.0,-0.2071428571428571,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Nigeria decentralises police in bid to counter armed violence | Armed Groups News | Al Jazeera,3,4,1796852553.0,0.0,1.0,0.0,0.0,0.0,0.21875,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,"Update: Some of you suggested board games, so I want to take this a step further 😂",3,0,1796844148.0,0.0,0.0,0.0,0.0,0.0,0.01822916666666667,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Choose to sell yourself for a profit,8,2,1796822615.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,Nigerian Girls Forever,38,11,1796790870.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,What's the best free CBT platform for jamb,1,0,1796860119.0,0.0,0.0,0.0,0.0,0.0,0.7,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,nigeria,How do I know when to go and get my PVC?,2,4,1796842815.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Foods I miss as a South African living abroad,70,35,1796880647.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Simelane takes aim at DA-led city over Aloe Ridge housing scandal,9,7,1796890831.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Cabin Crew Height Requirements and Aviation Schools in Johannesburg,9,1,1796844654.0,0.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,So hot recently,715,60,1796750467.0,0.0,0.0,0.0,0.0,0.0,0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,To lawyers who use AI: gtfo,277,67,1796764347.0,0.0,0.0,1.0,0.0,0.0,0.30000000000000004,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Graphic card prices in south africa are insane,125,56,1796778782.0,0.0,0.0,0.0,0.0,0.0,-0.1607142857142857,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,More tickets released for New Year’s Test after fan uproar,34,6,1796790120.0,0.0,0.0,0.0,0.0,0.0,0.3181818181818182,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Present ideas from Ireland,3,11,1796821842.0,0.6666666666666666,0.0,0.0,0.0,0.3333333333333333,0.2772727272727272,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Malatsi defends SABC TV licence fee increase for businesses and dealers,12,16,1796793065.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Cape Town fire destroys 100 shacks,18,1,1796764481.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,"Mashaba cuts political staff, saves Johannesburg R28 million",75,41,1796720331.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Freedom Front Plus says it's not willing to save ANC-ActionSA Tshwane coalition | The Citizen,102,18,1796621666.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,I made this a year ago...life was rough,57,7,1796592540.0,0.0,0.0,0.0,0.0,0.0,-0.13333333333333333,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,I deregistered and I owe the institution.,41,15,1796475343.0,1.0,0.0,0.0,0.0,0.0,0.425,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Helen Zille tells on herself,0,44,1796556953.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,My Robot is ready for Dezember,98,17,1796408274.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,southafrica,Three minute showers,0,9,1796538034.0,0.0,0.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,"Senegal was sent cheap broken rice and turned it into its national dish, thiéboudienne. Animated as a souwer, a reverse-glass painting [OC]",97,9,1796849815.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Why are we witnessing a resurgence of authoritarianism and democratic backsliding across Africa?,20,14,1796828845.0,0.0,0.0,0.0,0.0,0.0,-0.0625,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’,20,8,1796820521.0,0.0,0.0,0.0,0.0,0.0,-0.1125,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,The High-Wage Trap: Why Nigeria’s Oil Wealth Killed Its Factories in the late 1970s,11,1,1796820520.0,0.0,1.0,0.0,0.0,0.0,-0.03499999999999999,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Ebola vaccine trial bolsters Democratic Republic of the Congo outbreak response,8,1,1796818486.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,"$19 or 3200ETB worth of groceries in Addis Ababa, Ethiopia 🇪🇹",120,15,1796758411.0,0.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Djibouti plans $600 million port expansion under first-of-its-kind financing deal,11,1,1796744155.0,0.0,0.0,0.0,0.0,1.0,0.425,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,"Why black Americans are leaving Ghana after falling in love with ""the motherland""",145,49,1796679581.0,1.0,0.0,0.0,0.0,0.0,0.23333333333333334,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,French media tycoon Bolloré slapped as he enters court for Togo bribery trial,61,9,1796675554.0,0.0,1.0,0.0,0.0,0.0,0.025,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News,21,2,1796619425.0,0.6666666666666666,0.0,0.0,0.0,0.3333333333333333,-0.11499999999999996,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,African cultural elements newly inscribed on UNESCO's Intangible Cultural Heritage list,88,4,1796555534.0,0.0,0.0,0.0,0.0,0.0,0.07662337662337662,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,When the Book of Enoch was African: Perspectives from Medieval Ethiopian Theologians.,16,2,1796575045.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,"When Morals Meet Reality: Europe’s Sudden Change of Heart on Burkina Faso, Mali, and Niger",31,8,1796552996.0,0.0,0.0,0.0,0.0,1.0,0.006060606060606058,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Is being socially progressive in an African country jarring?,54,24,1796473705.0,0.0,0.0,0.0,0.0,0.0,0.16527777777777777,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Sharing my latest painting with you,292,19,1796396425.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Meta bans 1.8M accounts tied to West Africa sextortion,36,3,1796434195.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,Africa,Detention of Nigerian journalists under cyberstalking law prompts outrage,21,3,1796315736.0,0.0,1.0,0.0,0.0,0.0,-0.21666666666666667,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,مقترح جديد عامل جدل,47,29,1796895267.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,جاب من الاخر,30,7,1796895932.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,فككو من البنزين والبطاطس والحاجات اللي خلتنا بقينا ارخص من الخرا وقولولي اجيب منين مواقع نودز مصري,23,31,1796892220.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,لنا الله و حسبي الله ونعمة الوكيل,94,32,1796857187.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,لا حقيقي جبت اخري,55,17,1796855582.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,العرص ده هيمشي امتى؟,110,48,1796837982.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,اهو يوم ندعي التنميه ويوم ندعي الفقر واهي بتمشي,31,11,1796862216.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,هل الغربة لسه حلم المصريين ولا الفكرة بقت مبالغ فيها؟,8,13,1796888023.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,سقفة اجماعة للدكتورة اماني شاخر,45,49,1796846896.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,Way down in the hole | part 1,18,1,1796861777.0,0.0,0.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,إزاى أفيد مصر من غير ما أرجع مصر؟,6,16,1796875985.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,بعد رفع البنزين رسميا انا هحتاج ضعف علشان اكمل الشهر,19,9,1796856116.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,هو ليه خازوق زيادة البنزين المرادي كان ع الناشف يعني لا حسام ولا ومراته ولا سكس مسرب ولا اي اثارة جدل,2,4,1796899642.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,هل يعي المواطنون معنى المواطنة .. لا اظن,3,8,1796889908.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,Piano Tutoring | تعليم البيانو,3,1,1796889122.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,انا كنت هفول قبل البنزين ميغلي ياريتني فولت يحرق ميتين ألكسل ابو دي بلد,8,6,1796867842.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,middle_east_africa,egypt,Calligraphy and art scene in Cairo?,3,0,1796885819.0,1.0,0.0,0.0,0.0,0.0,0.20625,lexicon
+2026-12-10T11:45:15Z,europe,europe,A Danish nonprofit Facebook alternative passed its two-year user goal in two days,878,76,1796885002.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,europe,EU agrees on deal to create a digital version of the euro,596,145,1796889296.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,europe,Andrew Tate charged in U.K. with sex offenses against 15-year-old girl,4190,147,1796848077.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,europe,europe,Majority of marriage ceremonies in Poland non-Catholic for first time on record,311,25,1796897491.0,0.5,0.0,0.0,0.0,0.5,0.125,lexicon
+2026-12-10T11:45:15Z,europe,europe,"Half of Ukrainians in Poland report facing hostility, finds major new study",92,24,1796897506.0,0.0,0.0,0.0,0.0,0.0,0.010732323232323232,lexicon
+2026-12-10T11:45:15Z,europe,europe,The Kremlin worries that the European Union might end up replacing NATO,2636,421,1796831006.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,europe,How Canadian weed is flooding Europe’s black market through Atlantic ports,72,58,1796897288.0,0.0,0.0,0.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,europe,europe,Greenland is in talks to create first permanent NATO base on the Arctic island,541,34,1796857033.0,0.0,0.0,0.0,0.0,1.0,-0.275,lexicon
+2026-12-10T11:45:15Z,europe,europe,Saxony-Anhalt elections: AfD posted 20% of social media content but got 80% of the exposure,2607,241,1796824716.0,0.0,0.0,0.0,0.0,0.0,0.03333333333333333,lexicon
+2026-12-10T11:45:15Z,europe,europe,Why Putin hates Britain more than America,976,354,1796841617.0,0.0,1.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,europe,europe,Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law,6019,400,1796805548.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,europe,"US blocks Bulgaria, Croatia and Romania from joining OECD over trade dispute with EU",659,62,1796838849.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,europe,Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium,25,10,1796901638.0,0.0,0.0,0.0,0.0,0.0,-0.30000000000000004,lexicon
+2026-12-10T11:45:15Z,europe,europe,"Spare rooms and overcrowded homes in the EU and 4 other countries, 2025",26,13,1796894068.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,europe,europe,Suspect in missing Hungarian Central Bank funds captured in Moscow,661,10,1796829277.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,europe,europe,Spanish Right-wing coalition blocks EU vote on Gibraltar Brexit deal,152,80,1796857449.0,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,lexicon
+2026-12-10T11:45:15Z,europe,europe,Spotify to cut 400 jobs worldwide and shut down Netherlands office,1077,125,1796818935.0,0.0,0.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,europe,europe,Greece halts funding for US weapons for Ukraine initiative,208,80,1796849816.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,europe,UK government drops JCB from event after claims it sold diggers to Russia,146,11,1796855334.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Eritrean nationals blocked from visiting UK,167,133,1796900272.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Council fined for not translating meetings into Welsh,187,113,1796883695.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,UK government drops JCB from event after claims it sold diggers to Russia,821,86,1796850286.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Sadiq Khan launches pro-London campaign to challenge Trump’s disinformation,88,19,1796891957.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,"Apprentice star made ""millions"" selling unproven treatment",66,49,1796897956.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Homelessness in England rises by 58% in a decade as Manchester sees a fivefold increase,245,123,1796871580.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Eritrean nationals blocked from visiting UK after their government's refusal to take back criminals and failed asylum seekers,60,27,1796900200.0,0.0,0.0,0.0,0.0,0.0,-0.25,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,The hidden deal that let Man City make £242m renaming taxpayer-owned land,76,61,1796890740.0,0.0,0.0,0.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Russia calls for UK government to 'change course' but insists Putin does not hate British people,49,118,1796894212.0,0.0,1.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record,189,165,1796865504.0,1.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Home Bargains shopper 'forced' to pay for stolen item she didn't take,324,61,1796852262.0,0.0,0.0,0.0,0.0,0.0,-0.30000000000000004,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Andrew Tate charged with sexual offences against girl of 15,948,109,1796830354.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids,948,518,1796826376.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Labour Party investigating cyber-incident affecting its systems,22,27,1796897212.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Daniel Radcliffe tells LBC News it would be ‘irresponsible’ not to support retiring British actors,1030,155,1796821549.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Labour MPs Form Backbench Group To Push For Trail Hunting Ban,18,7,1796899653.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,Martinez says Birmingham is 'ugly' and like a 'cemetery',194,150,1796852674.0,0.0,0.0,0.0,0.0,0.0,-0.7,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,'Misleading' Christmas event upsets families,17,73,1796899571.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,unitedkingdom,PM: 'It was the BBC that educated kids during the pandemic',444,683,1796835505.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Affaire Quentin Deranque : ce que révèlent les textos échangés entre Némésis et les néonazis d’Audace Lyon,309,32,1796893545.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,« On me fait mal à la zézette » : deux nouvelles maternelles parisiennes touchées par le scandale du périscolaire,282,66,1796893810.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,"L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",183,76,1796888470.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Annonces de l'Arcom : Nous ne pouvons accepter cette attaque attentatoire à la liberté éditoriale,103,29,1796898046.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,"Fuite de données : la CNIL met en demeure la Direction générale des finances publiques pour ""manquements""",96,4,1796893097.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Le policier de l’affaire Sarkozy-Kadhafi livre le récit de son enquête titanesque,55,3,1796896205.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Élève avocate sommée de retirer son bandeau pour prêter serment : « Je me suis sentie abandonnée »,53,107,1796896179.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,"Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",617,24,1796845383.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law,42,8,1796897557.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes,695,755,1796841643.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,The “optimism gap”. Source at bottom,70,53,1796885152.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,"Vladimir Poutine annonce que la Russie va renforcer sa présence militaire à Kaliningrad, un territoire russe entre la Pologne et la Lituanie",34,21,1796899758.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Documents expose Israel’s state-funded propaganda network,263,8,1796857839.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,europe,france,"ENQUETE FRANCETV. ""Il ne s'est jamais justifié"" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",27,14,1796900946.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Du métal remplacé par du carton et 40% de hausse de prix: le patron d'Intermarché sort une boîte de biscuits bien connue devant les sénateurs pour s'insurger contre les industriels,411,97,1796846783.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,"« Les prix pourraient continuer à monter au moins jusqu’en mars » : le kilowattheure de gaz va augmenter de 3,9 % dès janvier",32,68,1796895376.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,"CNews : mourir de rire, c'est interdit ! - Akim Omiri, La Riposte",19,5,1796901222.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,france,Le rendez-vous - Par Daniel Schneidermann,24,4,1796892719.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,germany,Merz furiously denies own party helped AfD seize power in Saxony-Anhalt,1000,193,1796852481.0,0.0,0.0,0.0,0.0,0.0,0.6,lexicon
+2026-12-10T11:45:15Z,europe,germany,“Ich belle dich morgen an” and other ways to make your coworkers laugh,1065,132,1796833901.0,0.0,0.0,0.0,0.0,0.0,0.034999999999999996,lexicon
+2026-12-10T11:45:15Z,europe,germany,Which German speaking city would you move in your 30s single if you have the spoilt for choice,59,133,1796887264.0,0.0,0.0,0.0,0.0,0.0,-0.043551587301587306,lexicon
+2026-12-10T11:45:15Z,europe,germany,Finding a normal sized broom seems IMPOSSIBLE?,10,85,1796889614.0,0.0,0.0,0.0,0.0,0.0,-0.13666666666666663,lexicon
+2026-12-10T11:45:15Z,europe,germany,My mental health is probably totally gone,64,98,1796852564.0,0.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,europe,germany,Driving test failed 4th time. Really depressed now.,95,69,1796826697.0,0.0,0.0,0.0,0.0,0.0,-0.018333333333333333,lexicon
+2026-12-10T11:45:15Z,europe,germany,A little update and hopefully some positivity for anyone struggling with the job market in Germany,95,14,1796823282.0,0.0,0.0,0.0,0.0,0.0,-0.32916666666666666,lexicon
+2026-12-10T11:45:15Z,europe,germany,TUV/Fahrschule made a mistake about my theory exam language which I will have to pay for.,28,44,1796838232.0,0.0,0.0,0.0,0.0,0.0,0.03333333333333333,lexicon
+2026-12-10T11:45:15Z,europe,germany,My findings after four years in Germany,860,430,1796769686.0,0.0,0.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,europe,germany,ICE Train on A Holiday Sunday,0,7,1796896544.0,0.0,0.0,0.0,0.0,0.0,0.06818181818181818,lexicon
+2026-12-10T11:45:15Z,europe,germany,Mentally ill landlord attacked neighbour,14,4,1796841287.0,0.0,1.0,0.0,0.0,0.0,-0.1625,lexicon
+2026-12-10T11:45:15Z,europe,germany,A walk through the Regensburg christkindlmarkt,46,2,1796814815.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,germany,How can I quit my Werkstudent job as soon as possible?,9,26,1796845957.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,germany,"GLS package disappeared in thin air, what can I do?",2,3,1796868515.0,0.0,0.0,0.0,0.0,0.0,-0.004166666666666673,lexicon
+2026-12-10T11:45:15Z,europe,germany,Should I switch job for 5k more ?,44,80,1796802605.0,1.0,0.0,0.0,0.0,0.0,0.39714285714285713,lexicon
+2026-12-10T11:45:15Z,europe,italy,"Accordo tra Parlamento Europeo e Consiglio Ue, ok all'euro digitale",64,33,1796888435.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,europe,italy,"Si finge pilota e vola gratis per anni: prende 245 aerei con un tesserino falso, condannato a sei mesi di carcere",239,39,1796842710.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Perché le pensioni si rivalutano e gli stipendi no,176,147,1796836490.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,I detenuti impiegati in carcere saranno pagati come i cittadini liberi,200,199,1796827327.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Report CNEL : 7 giovani (18-34 anni) italiani emigrano verso Paesi avanzati per ogni arrivo,100,39,1796837055.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,"Attacco informatico alla Asl2 di Savona, rubati dati sanitari dei pazienti - Ultima ora",39,2,1796854493.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Euro 7: cosa cambia davvero per chi compra un'auto nuova nei prossimi 12 mesi,33,45,1796852268.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,europe,italy,La replica in diretta di Mentana al comunicato di La7,302,124,1796802677.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Calenda annuncia la nascita della lista “Il Centro” e guarda già al dopo voto,113,142,1796816703.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,"Torino, la prima capitale d'Italia, in 3D dai Taurini a oggi: dal 1918 ogni edificio compare nell'anno in cui è stato costruito [OC]",24,4,1796818604.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,"NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",128,18,1796779398.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,europe,italy,"Camerieri sputano nel piatto di Salvini al ristorante a Bruxelles, rissa sfiorata durante le cena dei Patrioti",672,173,1796737111.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,"Il panettone artigianale, nuove regole: iscrizione all'albo e massimo 22 dipendenti",146,70,1796757764.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Caffè Italia * 09/12/26,14,102,1796788804.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Dataroom Milena Gabanelli - I costi nascosti dell’AI,155,110,1796733740.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,europe,italy,Incremento della produttività per ora lavorativa nel terzo trimestre 2026 rispetto al 2010,66,17,1796748679.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,In Italia violate 7.437 Postepay (1.968 con CVV) e 2.026 carte Intesa Sanpaolo (435 con CVV)  nel maxi furto con l’AI del 17-25 novembre,298,53,1796662160.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,italy,Sfregiato con una chiave un quadro di Guido Reni alla Pinacoteca di Bologna: 29enne denunciato a piede libero. Esclusiva Carlino,99,36,1796655240.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Un joven es asesinado en el centro de València al tratar de impedir una agresión sexual por un grupo de turistas,565,50,1796738566.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,europe,spain,RTVE quiere acelerar el apagón de la TDT en HD: su objetivo es que todos los canales emitan en UHD antes de 2031,69,23,1796741084.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Oldest known photo of Barcelona's Sagrada Família in construction (1892).,54,0,1796741287.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Casi un 80% del contenido nutricional en redes sociales es desinformación: ¿cómo podemos identificarlo?,42,4,1796736695.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Cuidemos la sanidad pública (Segunda parte),279,91,1796669910.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Spain's Constitutional Court Won't Hear Challenge to LaLiga's Piracy IP Blocks,322,56,1796637293.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Cuidemos la sanidad pública. No somos conscientes del tesoro que tenemos.,1177,334,1796374083.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Diferencia entre los votos de hombres y mujeres jóvenes [El País],449,533,1796123943.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,¡Con este mapa puedes recorrer Toronto entero!,0,1,1796252808.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,"La factura de la luz de un hogar medio con PVPC fue de 98,99 € en noviembre, la más alta desde 2022 (OCU)",33,13,1796131571.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,"Honestamente, tendría que haberse marcado un Estanislao de despedida",671,69,1796038689.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Spain shifts to the right as PP and Vox win clear majority amid record turnout,1134,1004,1795992654.0,1.0,0.0,0.0,0.0,0.0,0.39523809523809533,lexicon
+2026-12-10T11:45:15Z,europe,spain,La reportera de Informativos Telecinco Laura de Chiclana ha sido agredida por colonos israelíes mientras informaba sobre la violencia contra la población palestina en Cisjordania,2034,169,1795947906.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Me lo encontré en un mercadillo,60,33,1795966276.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,"r/Cacharreo, una comunidad para los que disfrutamos del DIY, la electronica, mecanica, impresion 3D, etc",34,5,1795970981.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,¿Y eso es malo?,330,46,1795869718.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,"La autodestrucción de Ayax y Prok (Rimembah, 2026)",0,2,1796010844.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,Un decreto ley de Trabajo endurece las obligaciones de igualdad salarial y transparencia en las condiciones laborales y aumenta las sanciones por su incumplimiento,78,36,1795875766.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,spain,"Cronología de cabeceras informativas: La 2 (parcial, 1974-2020) y Canal 24h (1996-presente) [coffemansky y EdwardSplat20, 2026]",1,0,1795833226.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,🔥 MAJOR FIRE BREAKS OUT AT FORMER INDUSTRIAL PLANT IN MOSCOW,1000,33,1796894539.0,0.0,0.0,0.0,0.0,0.0,-0.042708333333333334,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,Losses of the Russian military to 10.12.2026,564,8,1796878581.0,0.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"Another russian war crime: A Shahed drone strikes a shopping mall in Chernihiv,💔 injuring civilians and children. TRUMP'S FRIENDS.🤬",273,1,1796889285.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"A fire has been reported at the BaltKhim chemical facility near St. Petersburg, russia. The facility reportedly supplies chemical and petrochemical products to companies linked to russia’s military-industrial complex. 09Dec2026",1545,22,1796853869.0,0.0,0.0,0.0,0.0,0.0,-0.09999999999999999,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,Thousands of Ukrainian civilians face torture and indefinite detention inside russia's modern gulag system.,385,6,1796875092.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"From Zircon Missiles to Jet-Powered Shaheds, Ukraine Downs Over 7,500 Aerial Targets in November",91,1,1796895542.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support,920,260,1796849162.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"The villagers of Komyshuvakha in Ukraine always had 1 place to run in an air raid: the underground school, buried 7mtrs below the surface. But Russian forces dropped multiple bombs directly on the site, killing at least 72 people. Four are still missing.Here are the lives of some of the victims",431,10,1796863924.0,0.0,0.5,0.0,0.5,0.0,-0.08,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,What a few minutes in a Ukrainian trench feel like 🇺🇦,1962,19,1796830687.0,0.0,0.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,US Reportedly Asked Ukraine Not to Strike Moscow During FBI Director Kash Patel's Unannounced Visit to Russia,238,32,1796871759.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"- Dasha Burns (Politico): „Do you think that this US administration wants Ukraine to win the war?” - President Zelenskyy: “No. No, of course they don’t want, because they understand that if we will win, russia will lose.”",729,23,1796846784.0,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.6,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,Veteran's horror after drone kills rescued animals in Ukraine,138,8,1796878912.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,German chancellor pledges to continue supporting Ukraine amid declining public backing,259,6,1796865708.0,0.0,0.0,0.0,0.0,0.0,0.08333333333333333,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"A beautiful angle of the massive fire at the Rosneft owned oil depot in Dinskaya, Krasnodar Krai region. 08Dec2026",1011,10,1796838474.0,1.0,0.0,0.0,0.0,0.0,0.425,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"More footage of the aflame BaltKhim chemical facility near St. Petersburg, russia. The facility reportedly supplies chemical and petrochemical products to companies linked to russia’s military-industrial complex. 09Dec2026",450,5,1796854029.0,0.0,0.0,0.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,France Supplies Ukraine With Additional Mirage 2000 Fighters and Ammunition for Countering Drones,728,8,1796841058.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,"The R-280 highway, leading towards the temporarily occupied Crimea, remains congested, while the Defense Forces continue to strike the occupiers' logistical routes using drones, and the intensity of these attacks remains high. Published: 08Dec2026",359,6,1796848730.0,0.0,1.0,0.0,0.0,0.0,0.16,lexicon
+2026-12-10T11:45:15Z,europe,ukraine,Missiles hit a russian drone plant 170 km from the front line during a working day,553,11,1796839703.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,poland,FedEx ma własną matematykę,827,251,1796891197.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,poland,"Pressure the aggressor, not the victim, Poland’s top diplomat tells US",59,1,1796899256.0,0.0,0.0,0.0,1.0,0.0,0.2125,lexicon
+2026-12-10T11:45:15Z,europe,poland,Motorsports: Polish teenager joins Williams F1 driver academy,67,1,1796891774.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,poland,Polish rescuers to receive top environmental award after saving nine bison,19,0,1796899544.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,europe,poland,Journalism is on the next level of clickbaitery,93,14,1796853135.0,0.0,0.0,0.0,0.0,0.0,-0.06666666666666667,lexicon
+2026-12-10T11:45:15Z,europe,poland,"New US defense budget agreed, Poland is fucked once again",221,79,1796827874.0,0.0,0.0,0.0,0.0,0.0,-0.015909090909090907,lexicon
+2026-12-10T11:45:15Z,europe,poland,Poland ranks among world’s best for English. Poles scored significantly higher in reading than in speaking,288,29,1796820240.0,0.0,0.0,0.0,0.0,0.0,0.4166666666666667,lexicon
+2026-12-10T11:45:15Z,europe,poland,'Great deal of luck': Pair escape serious injury as plane crashes by Polish house,4,1,1796892324.0,0.0,0.0,0.0,0.0,0.0,0.23333333333333336,lexicon
+2026-12-10T11:45:15Z,europe,poland,Ukrainian dies after self-immolation in Polish capital. The 22-year-old had been in critical condition in intensive care,229,53,1796812832.0,0.0,0.0,0.0,1.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,europe,poland,"Poland just approved automatic 60-day temporary residence permits for citizens of the US, UK, Japan, South Korea, and Australia",198,132,1796809743.0,0.0,0.0,0.0,0.0,0.0,-0.1638888888888889,lexicon
+2026-12-10T11:45:15Z,europe,poland,"The UN just passed a resolution, which carries no legal force, calling for action against modern forms of colonialism, such as economic pressure, sanctions, and outside meddling in countries' internal affairs",67,88,1796830414.0,0.0,0.0,0.0,0.0,0.0,0.05714285714285715,lexicon
+2026-12-10T11:45:15Z,europe,poland,Poland moves to introduce fast-track residence permits for migrants from developed countries,175,92,1796809282.0,0.0,0.0,0.0,0.0,0.0,0.15000000000000002,lexicon
+2026-12-10T11:45:15Z,europe,poland,Polish president opposes shooting down missiles over Ukraine,143,166,1796811199.0,0.0,0.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,europe,poland,Wreckage of large drone found on Polish beach near Russian exclave,39,0,1796832271.0,0.0,0.0,0.0,0.0,0.0,0.10476190476190476,lexicon
+2026-12-10T11:45:15Z,europe,poland,Polish Alchemy: Turning Money to Muscle,1,0,1796901227.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,poland,Empire State of Mind,27,28,1796830550.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,poland,Badger - part 2,25,10,1796828160.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,"Greenland wants NATO to put down permanent roots on the island, months after President Donald Trump’s threats to annex the territory rattled the military alliance and U.S. relations with Denmark.",25,1,1796893171.0,0.0,0.0,1.0,0.0,0.0,-0.018518518518518528,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Donald Trump invites Finnish President Stubb to speak at G20 summit,106,53,1796833853.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Kremlin-aligned TV host Vladimir Solovyov suggests nuking Denmark,209,161,1796803192.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Four Nordic firms among the top-100 largest suppliers of arms and military services,201,40,1796765304.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,The world's 35 largest economies by GDP in 1964 and 1989 (excluding Warsaw Pact countries) [OC],3,9,1796814449.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,The Icelandic women's soccer national team celebrate qualifying for their first-ever World Cup,451,15,1796625327.0,0.5,0.0,0.0,0.0,0.5,0.25,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Anarchist Occupation in Norway preventing the largest explosives factory in Europe being built has potentially not yet been evicted! KNUS KRIGSMASKINEN,0,6,1796786853.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Any recommendations for all-inclusive coliving spaces in Nordic countries?,0,6,1796741991.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Vi i folkebevægelsen ønsker en glædelig ufafhængighedsdag til vores Finske venner! Häävä itsenäisyyspäivää!,80,0,1796554822.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,The choir part gives me chills every single time. (Finlandia hymn with english translation),14,0,1796586878.0,0.0,0.0,0.0,0.0,0.0,-0.03571428571428571,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Trump’s reaction to meeting with his “friend”,381,74,1796445496.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Possible Reykjavik metro system [Final],0,6,1796576051.0,0.0,0.0,0.0,0.0,0.0,0.08,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,"Reporter to Sweden's new Minister for Culture and Democracy, Niels Paarup-Petersen: So, do you have any skeletons in the closet? Niels: I do! I'm Danish.",495,97,1796413673.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Putin orders Russias Arctic regions to prepare for wartime,383,127,1796400705.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,A tale of two genders,274,44,1796391528.0,1.0,0.0,0.0,0.0,0.0,-0.058571428571428566,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,I gathered Norway's open real-time data in one map (rundtnorge.no),54,7,1796387637.0,0.0,0.0,0.0,0.0,0.0,0.09999999999999999,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,"""May our tribe not sink into oblivion! Despite the broken bond: Eternally faithful to our tribe!"" – Cover of the Finland-Swedish magazine Svensk Ungdom, 1930",36,8,1796356225.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Karf family found in Norway after evading authorities for two and a half years,91,3,1796323093.0,0.0,0.0,0.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Nato divide over British-French Kaliningrad plan?,0,10,1796461920.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,europe,nordiccountries,Denmark says it will sign nuclear deterrence plan with France,148,28,1796281567.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,U.S. moves to ban Canadian companies from bidding on federal contracts,894,424,1796850778.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Orb squeeze toys sold across Canada recalled due to asbestos,576,68,1796859145.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,americas,canada,Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US,617,179,1796856323.0,0.0,0.0,0.0,0.0,0.0,0.005681818181818177,lexicon
+2026-12-10T11:45:15Z,americas,canada,Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government | CBC News,710,328,1796853297.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,“I’m staying as leader!” Poilievre announces to unattended Christmas party,455,37,1796858154.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Canada should not be providing a stage for Modi’s propaganda rally,1655,300,1796828896.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,americas,canada,"Sikh separatist group alleges India surveilling Canadians, including sitting MP, on eve of Modi's visit",307,318,1796858442.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,PM Carney will not attend Modi rally on Friday: source,611,419,1796841862.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Doug Ford calls Bank of Canada rate hike ‘completely unacceptable’,184,213,1796865918.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,americas,canada,"New details emerge about Tumbler Ridge guns seized, then returned to shooter’s mother",152,68,1796866409.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,americas,canada,"Fluoride shortage hits cities across Canada, including Ottawa and Winnipeg",257,145,1796851616.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Immigration minister gives no timeline on Quebec’s $690-million asylum reimbursement request,267,65,1796847537.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Why Canadian businesses like Chapman’s Ice Cream are looking for suppliers outside the U.S.,16,1,1796899756.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,"Bank of Canada hikes rates, says it is well placed to manage risks",641,487,1796827606.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Protesters urge Senate to reject Bill C-39 at rallies across Canada,585,246,1796828879.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,"Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",121,51,1796857791.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,americas,canada,"If Conservative caucus ousts Poilievre, he'd run again for leadership: source | CBC News",287,369,1796840971.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,canada,Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison,124,33,1796856617.0,0.0,0.0,0.0,0.0,0.0,0.4,lexicon
+2026-12-10T11:45:15Z,americas,canada,"Intimate photos leaked? Ontario could soon let you sue, but some experts say the move isn't enough",18,8,1796895127.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,americas,canada,‘Barbie with a body count’: Disturbing ChatGPT exchanges with Tumbler Ridge shooter revealed,807,314,1796819614.0,0.0,0.0,0.0,0.0,1.0,-0.5,lexicon
+2026-12-10T11:45:15Z,americas,mexico,Salió más fiera la doña,387,42,1796863187.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"Este tipo de post de ""empresarios"" me ponen a pensar",724,224,1796850144.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"Wow eso si no me lo esperaba *guiño, guiño*",110,11,1796881889.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,americas,mexico,El emprendimiento infantil es una forma horrible de romantizar el trabajo infantil.,177,65,1796870440.0,0.0,0.0,0.0,0.0,0.0,-1.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,¿Té Delicioso o Veneno Mortal? Den sus mejores argumentos,244,41,1796862535.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,Reddit esta muerto....este es el principio del fin del internet,68,26,1796887091.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,México retira reconocimiento al cónsul de Israel en Cancún,129,13,1796867123.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"Frida Kahlo rompe récord en subasta con venta de ""El sueño (La cama)"" por 47 millones de dólares estableciendo una nueva marca para una pieza realizada por una mujer artista vendida en subasta.",65,7,1796880024.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,Porque no veo a ningun medio hablar de la ley mas destructiva de la privacidad de la historia,154,112,1796852482.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,Que repercusiones creen que habría tenido México si en la guerra cristera uno de los bandos ganaba a la fuerza?,53,54,1796868644.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"Ya entiendo, no es que esté mal subir el salario mínimo, es que está mal cuando lo hace la izquierda.",22,11,1796884673.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"pinche disculpa tibia de youtuber pocos huevos ""ay esq me sacan de contexto😭"" ""ay esq hay que mantenerlo en privado😭""",354,49,1796829237.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,¿Cuál es el concierto más inolvidable al que han ido y qué momento exacto lo hizo tan especial? 🎤,41,64,1796869244.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"México, en un futuro",634,31,1796810316.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,mexico,El escorpión dorado si fuera maestro de universidad,53,5,1796854900.0,0.0,0.0,0.0,0.0,0.0,0.375,lexicon
+2026-12-10T11:45:15Z,americas,mexico,Miedo a la maña,27,38,1796861248.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,americas,mexico,"De cada 100 pesos recaudados, los magnates aportan 21 centavos: Oxfam",59,5,1796845941.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,brazil,200+ upvotes for saying that Brazilians don't understand the concept of racism (racism is a crime in Brazil),196,58,1796762136.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Bolsonarists are very thin-skinned in 2026 !,140,44,1796553708.0,0.0,0.0,0.0,0.0,0.0,-0.52,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Is my mum being paranoid or should I take some things she’s saying into consideration for my return home?,30,27,1796566724.0,0.0,0.0,0.0,0.0,1.0,0.029999999999999992,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Arrival time during carnaval,6,16,1796589086.0,0.0,0.0,0.0,0.0,1.0,0.0625,lexicon
+2026-12-10T11:45:15Z,americas,brazil,"I moved here to be with my partner, but it didn't work out with them. What's the best way to sell everything I bought?",194,233,1796368386.0,0.0,0.0,0.0,0.0,0.0,0.55,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Warning about scammers using this sub,141,56,1796255148.0,0.0,0.0,1.0,0.0,0.0,-0.14166666666666666,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Help: Delta isn't letting me on the plane,39,83,1796160164.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Cachoeira do Buracão – A Leap into the Black Abyss,14,4,1795964381.0,0.0,0.0,0.0,0.0,0.0,-0.1611111111111111,lexicon
+2026-12-10T11:45:15Z,americas,brazil,"Returned to Brazil for the first time after 26 years living in the USA, some food items are/dishes are just so much different to me, have you experienced that? Or maybe, have you had food items from here raw or cooked that just tastes so much different than other places?",0,66,1795955986.0,0.0,0.0,0.0,0.0,1.0,0.07108974358974358,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Blowing your nose considered rude?,53,73,1795592668.0,0.0,0.0,0.0,0.0,0.0,-0.15793650793650788,lexicon
+2026-12-10T11:45:15Z,americas,brazil,"Fábio Gomes Trindade in Goiás, Brazil",447,6,1795520766.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,brazil,"International exchange student here, can’t decide between Rio and Florianópolis. Any advice?",33,77,1795544911.0,0.0,0.0,0.0,0.0,0.0,0.016666666666666666,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Is it true that many Brazilians don't consider themselves Latinos?,183,381,1795295240.0,0.0,0.0,0.0,0.0,0.0,0.39,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Suggest not-too-obvious tattoo ideas to represent Brazil,36,119,1795102722.0,0.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,americas,brazil,"If you gringos like Brazil so much, it's time you learned the truth",1249,231,1795019457.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Time Sensitive: where can a phenomenally talented guest (he arruved today) just drop in (SP) and play and jam (guitar/harmonica)?,6,5,1795119591.0,0.0,0.0,0.0,0.0,0.0,0.19999999999999998,lexicon
+2026-12-10T11:45:15Z,americas,brazil,Brazil's isolated Awá Indigenous tribe forced to contact outside world after running out of food,302,19,1795020999.0,0.0,0.0,0.0,0.0,0.0,-0.15000000000000002,lexicon
+2026-12-10T11:45:15Z,americas,brazil,"The Milky Way arch over Lençóis Maranhenses, Brazil",514,12,1794963505.0,0.0,0.0,0.0,0.0,0.0,-0.025,lexicon
+2026-12-10T11:45:15Z,americas,brazil,What to wear-Carnaval,25,36,1794793749.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Un par de delirios,518,64,1796845476.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,"El presidente, Luis Caputo y Federico Sturzenegger festejan el cambio de la Carta Organica del BCRA.",154,84,1796867434.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Patrulla Municipal de Mar del Plata,195,33,1796861346.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,AKA jorge todesca,1257,52,1796824371.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,"Ex-trabajador del instituto de menores de Lomas de Zamora: ""Son delincuentes, muchos se han batido a duelo con la policia, robo agravado, todas las caratulas conviven""",168,32,1796856303.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Así fue la despedida de año de la Izquierda,203,345,1796841465.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Lionel Messi y La Colaboración Filosofal,347,78,1796827663.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cepo a la decadencia”,68,51,1796858832.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Alberto e Ian Moche aprenden canciones de IA en lenguaje de señas,12,27,1796892263.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,"Video: ""Yo vine porque Santi Caputo me dijo que a los peron3gros hay que ...""",74,145,1796854248.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,"""Cristina Libre"" El insolito pedido en medio del motin en Lomas de Zamora",79,92,1796848809.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,"Por el boom del petróleo y el litio, la minería marcó un nuevo récord en octubre y nueve meses consecutivos de crecimiento",5,1,1796901824.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,La Plata: Violenta pelea terminó con un hombre recibiendo un botellazo en la cabeza,324,265,1796816576.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,Fuiiiii siuuuuuuuu fuiiigghhh sssshhuuiii,238,127,1796821197.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,"Dio POSITIVO DE ALCOHOLEMIA mientras manejaba, la periodista le quiso explicar el PELIGRO",47,43,1796852281.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,argentina,A ver que dice la placa del noticiero...,102,27,1796831991.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Cartas de niños en Correos Chile,455,169,1796863624.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Me tiene podrido el argumento penca de “no todos tuvimos las mismas oportunidades”,566,234,1796847637.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Busco beta tester para Santiago Metro Simulator 2,186,42,1796866692.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,La mayoría de los chilenos considera que el país es bastante o totalmente corrupto y que la situación es peor que el año pasado,256,51,1796851087.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Suprema detecta cita a artículo penal inexistente en proyecto sobre retiro de estructuras precarias,20,2,1796900169.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,"Quiroz: ""Las cosas van a cambiar si se levanta temprano a trabajar y se va tarde""",368,259,1796842917.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Boric redobla críticas al ingreso de Chile al Escudo de las Américas: “Aquí se rompió una política de Estado” - Diario y Radio Universidad Chile,107,4,1796864352.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,El slop hecho por humanos siempre va a ser mejor que el slop hecho por IA,257,8,1796845746.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,A 20 años de la muerte de Pinochet: dictador pierde condena social mientras defensores ganan espacio,16,10,1796901138.0,0.0,0.0,0.0,0.0,0.0,0.03333333333333333,lexicon
+2026-12-10T11:45:15Z,americas,chile,Capturan en Pudahuel a tercer involucrado en muerte de joven universitario tras fiesta en Bellavista,128,22,1796855054.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Mi gata murió y no sé donde enterrarla,44,25,1796870047.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Me estafaron a los 10 años,167,39,1796841479.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,¿Por qué los medios insisten tanto en que Maximiliano Rosas era estudiante de Derecho de la UC? ¿Clasismo mediático?,319,117,1796826486.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Así con el mercado inmobiliario,76,46,1796852824.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,Campos de Hielo Sur: denuncian uso de refugio por tropas argentinas,79,12,1796845387.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,chile,¿Cuáles han sido los dolores físicos más fuertes que han experimentado?,25,176,1796865793.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Para que pidan un deseo xd,408,18,1796849631.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Y así con todo...,147,12,1796859258.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Migrar a Canadá siendo colombiano ganando 14 millones al mes,23,51,1796870950.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,"Igual aquí, allá y acullá.",18,10,1796870952.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,¿Que gracia tiene que nuestro sistema de salud sea privado si el gobierno lo termina rescatando cada vez que falla?,81,35,1796833842.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Está de la Espriella usando los elementos de seguridad y de justicia como herramienta de amedrentamiento contra sus contradictores?,24,19,1796854578.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Diciembre es un mes muy pesado,8,5,1796867487.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,¿Que puede hacer uno cuando la policía no hace absolutamente nada?,73,32,1796823049.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Ciudad que enamora,55,18,1796826278.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,¿Cual a sido la experiencia más paranormal o aterradora que haz tenido?,1,0,1796903085.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Tributaria: gobierno desmonta eliminación de subsidios a Soat y diésel,26,41,1796837771.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Gobierno De La Espriella pide mantener 375 cargos de la Contraloría para vigilar regalías,2,3,1796886958.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Alguno ha usado Claro IA?,3,3,1796878413.0,0.0,0.0,0.0,0.0,0.0,-0.35,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Entonces la cuchita de los frijoles termino siendo una mentira y una estrategia de marketing en la que caímos todos.,8,11,1796859125.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Testamentos en Colombia,14,36,1796846722.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Cuales creen que son los símbolos de estatus hoy en días?,13,55,1796843836.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,colombia,Parejas que hayan tenido con depresión y ansiedad,2,8,1796880099.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,Senator Bernie Sanders: “Healthcare is a human right.”,4,0,1796886088.0,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,lexicon
+2026-12-10T11:45:15Z,americas,usa,Kash Patel’s Secret Visit to Moscow,1,0,1796898132.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,americas,usa,"Hey MAGATs and corrupt Democratic establishment, call us radical leftists all you want. I’ll keep fighting for democracy, equality, affordable healthcare, and the rights and well-being of the American people. No insults, intimidation, or political labels will silence me. I’m not backing down!",12,0,1796844394.0,0.0,1.0,0.0,0.0,0.0,-0.1638888888888889,lexicon
+2026-12-10T11:45:15Z,americas,usa,Call 1-800-For Rent.,4,0,1796848504.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,Shocking Trump File Omission in Epstein Release Exposed,9,1,1796833170.0,0.0,0.0,0.0,0.0,0.0,-1.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,"By Divine Providence, America’s Season of Civic Renewal Begins",2,0,1796849641.0,0.0,0.0,0.0,0.0,0.0,0.125,lexicon
+2026-12-10T11:45:15Z,americas,usa,Scoop: FBI director Kash Patel makes an unusual visit to Moscow,2,0,1796849181.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,americas,usa,How the Trump Administration Turned USAID Over to a Far-Right Crank,3,0,1796833120.0,0.0,0.0,0.0,0.0,0.0,0.19285714285714284,lexicon
+2026-12-10T11:45:15Z,americas,usa,"Michael Sellers (@michaeldsellers): ""Wish I’d said that.""",1,0,1796846366.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,AOC for US Senate in 2028.,14,2,1796758585.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,"Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",4,0,1796747149.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,Elon Musk Just Made A Rather Alarming Admission About His Views On Democracy,4,0,1796746311.0,0.0,0.0,0.0,0.0,0.0,-0.03333333333333333,lexicon
+2026-12-10T11:45:15Z,americas,usa,Zelensky: Trump is not my friend,2,0,1796720765.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover,10,1,1796656635.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,americas,usa,Dreading Friday Afternoons: Inside the Purge at DOJ and the FBI,3,0,1796653517.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,"Delivery of Patriot missiles to Ukraine 'depends solely' on Hegseth, Zelenskyy says",4,2,1796631800.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,Ukraine urges UK to ramp up pressure on Trump over Starlink,2,0,1796641570.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,usa,"Why the hell do we have to wait until 2028? If Schumer admits it’s time to pass the torch, then pass the damn torch NOW! Why keep two more years of the same leadership while the Democratic Party pays the price? RESIGN and let someone else take the wheel!",47,6,1796575306.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Mamdani apologizes for slow response to fatal beating of immigrant chef,534,242,1796864390.0,0.0,0.0,0.0,0.0,0.0,-0.30000000000000004,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Mamdani proposes NYC crackdown on AI-doctored apartment listing photos,926,66,1796850194.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Another gathering in NYC this Saturday for Mr.Liang,201,10,1796874940.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"Boy, 12, charged with stomping Chinese chef to death on subway had absent father and 'crazy' mom who drank and partied at all hours, say neighbors, as Whoopi Goldberg calls for parents to be charged",1989,796,1796824762.0,0.0,0.0,0.0,1.0,0.0,-0.3,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"Mother of New York City subway beating victim 'Jacky' Liang hasn't been told he's dead: Family attorney. ""The family doesn't think that she can survive it,"" the family's lawyer said.",1003,158,1796838011.0,0.0,0.0,0.0,1.0,0.0,-0.046212121212121225,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"A Koreatown standby is closing after nearly 30 years. Woorijip’s lease is ending, but the Lee family plans to reopen eventually",383,29,1796852260.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,americas,nyc,AOC raises $2.6M in day 1 of Senate bid,258,78,1796855807.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"Serious crime in NYC subways fueled by mental illnesses, NYPD commissioner says",291,207,1796844988.0,0.0,0.0,0.0,0.0,0.0,-0.21666666666666667,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Riders divided on subway safety after man pushed down stairs at Times Square station,41,14,1796878764.0,0.0,0.0,0.0,0.0,0.0,-0.15555555555555559,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Free Hamster available,107,29,1796850837.0,0.0,0.0,0.0,0.0,0.0,0.0840909090909091,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"NYC Council, Mamdani advance major changes to bill regulating Amazon deliveries",60,5,1796860397.0,0.0,0.0,0.0,0.0,0.0,0.0625,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Mamdani Calls for $8 Billion in New Taxes on Wealthy New Yorkers and Corporations,253,313,1796830710.0,0.0,0.0,0.0,0.0,0.0,0.25757575757575757,lexicon
+2026-12-10T11:45:15Z,americas,nyc,The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.,342,64,1796821918.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"I collected 2,000+ prices from NYC clinics for implants, Invisalign, Botox, IVF and more. Here's what I found",107,23,1796843841.0,0.0,0.0,0.0,0.0,0.0,0.0011904761904761782,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Trump may sour on Mamdani when he sees NYC mayor’s great odds of being Time’s ‘Person of the Year’,75,20,1796849107.0,1.0,0.0,0.0,0.0,0.0,0.325,lexicon
+2026-12-10T11:45:15Z,americas,nyc,VIDEO: Mamdani heckled at his 'Tax the Rich' rally — for not being socialist enough,54,55,1796851673.0,0.0,0.0,0.0,0.0,0.0,0.1875,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Scaffolding finally removed from 5 ave and 53 st!,22,6,1796868123.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,nyc,Billionaire John Catsimatidis eyes $50 million run for Chuck Schumer’s Senate seat,169,140,1796828677.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,americas,nyc,"Mamdani’s $162M street homelessness plan: 1,600 new shelter beds, changes to encampment sweeps",117,185,1796830909.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,House passes bill to ban Chinese vehicles in the U.S. through at least 2042,9579,2178,1796866642.0,0.0,0.0,1.0,0.0,0.0,-0.15,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes,13726,845,1796855676.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Supreme Court rules man can sue website for disclosing video-watching history,6732,88,1796849499.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’,5354,201,1796853005.0,0.0,0.0,1.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,AI’s water use is colossal — scientists are now revealing just how big,3357,374,1796861442.0,0.0,0.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect,5751,285,1796847006.0,0.0,0.0,0.0,0.0,0.0,-0.1,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Every Oligarch Is a National Security Threat,21241,364,1796825316.0,0.0,0.0,1.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,"Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say",3214,412,1796848557.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,California Becomes the First State to Require Human Customer Service Agents at Large Companies,1818,64,1796857708.0,0.0,0.0,0.0,0.0,1.0,0.15476190476190477,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Nvidia Board Sued by Investor for Rehiring Jensen Huang as CEO,277,13,1796893974.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,"Cyberattacks hit at least 17 US states' unemployment systems, 7 take portals offline",874,45,1796870082.0,0.0,0.0,0.0,0.0,0.0,-0.3,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,"Microsoft's new workplace reality: Give 1,000% or take a buyout",2004,383,1796851756.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Most Americans call US president push to reinstate Nvidia CEO inappropriate,5616,102,1796832045.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron — soldering a single resistor unlocks Nvidia's built-in VBIOS profile,350,51,1796884851.0,0.0,0.0,0.0,0.0,0.0,-0.07142857142857142,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers,12086,1234,1796819379.0,0.0,0.0,0.0,0.0,0.0,0.05,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed,6388,391,1796824965.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,"If You Can’t Say Something Without AI, Don’t Say Anything at All",172,26,1796884375.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss,4005,407,1796820605.0,0.0,0.0,0.0,1.0,0.0,-0.08333333333333333,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,"Hackers Claim They Leaked 257,000 Photos From Inside Liberty Mutual Customers' Homes",1209,85,1796842994.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,technology,Nvidia is being sued for rehiring Jensen Huang as CEO,5356,119,1796809071.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,science,Data centers can produce pollution that is detectable from space. The average emissions rate from Colossus 2 was about 870 kilograms per hour. This rate is 19 times higher than what the data center is expected to emit if it is powered by turbines with standard emissions-control technology,7981,363,1796839453.0,0.0,0.0,0.0,0.0,0.0,-0.02,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Vegans had less varied gut bacteria than meat eaters, but vegans who ate the most protein caught up, suggesting protein matters for gut health more than we thought. Vegans still had more fibre-loving bacteria, lower blood sugar and cholesterol, and less inflammation, so their guts looked healthy.",1499,68,1796865580.0,0.0,0.0,0.0,0.0,0.0,0.3238095238095238,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Researchers have achieved a world-first by creating and directly measuring quantum entanglement between a free electron and the photon it emits, a breakthrough that could eventually enable gentler, more detailed electron microscopy of fragile samples.",121,6,1796897206.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,0.27499999999999997,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Being exposed to very muscular bodies – in the media, in social media, on the beach or at the gym – recalibrates the brains of young men to see these very muscular bodies as ‘normal’. This may lead to abuse of performance enhancing drugs or extreme training regimens and severe dietary restrictions.",4597,819,1796820744.0,0.0,1.0,0.0,0.0,0.0,0.09305555555555557,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Gentle, noninvasive electrical stimulation of the vagus nerve in the neck helped people eat less without noticing: 9.6% less food (comparable to early studies of low-dose GLP-1s) and 23.6% more slowly while still feeling full, suggesting a potential drug-free approach to appetite regulation",1911,56,1796835919.0,0.0,0.0,0.0,0.0,0.0,0.09166666666666666,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Sperm may hide in tiny folds inside the fallopian tube, waiting for an egg to arrive instead of racing ahead, which could explain how they survive for days. In a study using a lab-grown human fallopian tube model, trapped sperm swam off straight away when released, even after being held for 3 days.",5687,274,1796814925.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,science,New research reveals that simply sitting near a visible handgun modestly reduces students' ability to focus and filter out distractions.,2498,749,1796828105.0,0.0,0.0,0.0,0.0,1.0,0.08409090909090909,lexicon
+2026-12-10T11:45:15Z,street_topics,science,Waste product from strawberries may fight Parkinson's disease: « Potent antioxidants protect against neuronal damage. »,511,18,1796848727.0,0.0,0.0,0.0,0.0,0.0,0.15,lexicon
+2026-12-10T11:45:15Z,street_topics,science,STORM 58 may be the first known world outside our solar system to host moons. Astronomers discover three candidate exomoons circling a suspected planet eight times more massive than Jupiter,419,52,1796851242.0,0.0,0.0,0.0,0.0,1.0,0.1875,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Researchers tracking five epigenetic clocks in 1,769 adults found that overall ultraprocessed food intake is tied to faster biological aging, driven largely by processed animal products rather than all packaged foods.",546,44,1796836575.0,0.0,0.0,0.0,0.0,0.0,0.10714285714285714,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Microdosing magic mushrooms: people start to feel the effects of psilocybin at about 2.5 mg, while lower doses feel no different from a placebo, and no dose caused hallucinations or affected thinking, in a placebo-controlled study of healthy adults aged 18 to 55 given single doses of 0.5 to 4 mg.",20,4,1796902289.0,0.0,0.0,0.0,0.0,0.0,0.16571428571428573,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Energy drink consumption among U.S. adolescents is rising again after years of decline, particularly among teen athletes, according to a U-Mich study of nearly 159,000 students from 2010 to 2024",408,69,1796841421.0,0.0,0.0,0.0,0.0,0.0,0.08888888888888889,lexicon
+2026-12-10T11:45:15Z,street_topics,science,Study finds link between gambling venue closures and lower suicide rates. The study published in Health Economics found that closing a single electronic gaming machine venue in a neighbourhood was associated with a 9.8% fall in the area's annual suicide rate.,1202,28,1796817246.0,0.0,0.0,0.0,1.0,0.0,-0.07142857142857142,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"A new study finds that global warming is likely to outweigh the cooling effects of a weakening Atlantic Meridional Overturning Circulation (AMOC) across most of Europe by 2100. Ireland and Great Britain are the main exceptions, where a substantial weakening could result in net cooling.",73,3,1796869311.0,1.0,0.0,0.0,0.0,0.0,0.22900432900432904,lexicon
+2026-12-10T11:45:15Z,street_topics,science,Ancient hominins butchered a giant elephant 2.6 million years ago – the Ali Toyta 2 site in Ethiopia provides unprecedented snapshot of hominin behavior with use of stone tools by multiple individeuals,352,7,1796837578.0,0.0,0.0,0.0,0.0,1.0,0.19999999999999998,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Brief 1 to 2 minute bursts of incidental vigorous physical activity, such as stair climbing, brisk walking, or carrying heavy shopping, may substantially lower the risk of dementia, with meaningful benefits even with minimal frequency, finds a large study.",6051,123,1796782807.0,0.0,0.0,1.0,0.0,0.0,0.05918367346938775,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Adolescents who share warmer, more supportive, and less conflicted relationships with their parents tend to report lower levels of risky sexual behavior as young adults. Findings indicate that day-to-day parent-child dynamics may play a meaningful role in shaping young people’s sexual choices.",843,18,1796819908.0,0.0,0.0,0.0,0.0,0.0,0.3166666666666667,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"Parents of young children were the most likely to own pets (about 47%), but only 3% of them said their pet matters more to them than any human, compared with 23% of young childless owners, in a nationally representative survey of 1,022 Hungarian adults",241,153,1796842861.0,0.0,0.0,0.0,0.0,0.0,0.225,lexicon
+2026-12-10T11:45:15Z,street_topics,science,Children’s everyday interaction powers word learning. New research shows that pointing at something before you say its name—or naming whatever your toddler points at—is the best way to teach them new words,851,50,1796817960.0,0.0,0.0,0.0,0.0,0.0,0.2681818181818182,lexicon
+2026-12-10T11:45:15Z,street_topics,science,"A new study finds that dangerous humid heat during India's monsoon season has increased faster than dry heat since 1975, primarily due to rising greenhouse gas concentrations. Under a high-emissions scenario, most regions of India could experience three times as many humid heatwave days by 2100.",55,1,1796869143.0,0.0,0.0,1.0,0.0,0.0,0.07209956709956711,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Jose Mourinho: “Remember Arsene Wenger's 1000th game at Arsenal: Chelsea 6-0 Arsenal”,2300,394,1796887983.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,"Mbappé responding to Micah about missing the Ballon d'Or: ""Harry Kane deserved it, I deserved it, Lamine deserved it. It's okay, it was close. I will go for the next one""",11291,484,1796860229.0,0.0,0.0,0.0,0.0,0.0,0.09999999999999999,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,"Dean Huijsen, in an interview shortly before being left stranded by the Madrid team bus: “I believe we have shown that we are a family and a team. We defended together, stayed compact, and suffered together.”",3989,105,1796872642.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Alternative angles of Kylian Mbappe's goal against Arsenal 19',25088,1003,1796847826.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Kylian Mbappe talking about his reservations of talking to the media because they tend to twist his words and attack him personally rather than keeping the criticism on his performance on the pitch.,2358,165,1796873366.0,0.0,0.5,0.0,0.0,0.5,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,[MARCA] Dean Huijsen left stranded at the Emirates by Madrid’s team bus,4369,154,1796861712.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Multiple Spanish teams have come together in support of Athletic Bilbao against Real Madrid and RMTV’s manipulation of referees,1045,201,1796887451.0,0.0,0.0,0.0,0.0,0.0,0.06666666666666667,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Arsenal 0-[2] Real Madrid - Yan Diomande 4',9538,866,1796846734.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Dortmund 0-0 Inter - Kobel controlling a long shot attempt from Di Marco 36',6140,77,1796850077.0,0.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Arsenal 1 - [3] Real Madrid - K. Mbappé 19',6769,1295,1796847563.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,"For the first time under Mikel Arteta, Arsenal are on a six-game winless run in all competitions.",966,169,1796882515.0,0.0,0.0,0.0,0.0,1.0,-0.11000000000000001,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Kylian Mbappé (78) surpasses Lionel Messi's record (77) for the most UCL goals scored before turning 28,4041,243,1796853965.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Ruben van Bommel yellow card for diving vs Atletico Madrid 37’,688,126,1796886919.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,"Mourinho ""The players were amazing... I came back to Real Madrid in a really difficult moment for the club, where the team was not a team and the problems in the dressing room were big ones. If we can win in the first season, amazing. But I came to build, not just for today but for the future.""",1722,137,1796864476.0,0.75,0.0,0.0,0.0,0.25,0.21666666666666667,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,View from the stand of Mbappe’s second goal against Arsenal,260,83,1796900314.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Real Madrid secure their first-ever professional victory over Arsenal FC,2413,263,1796853840.0,0.5,0.0,0.0,0.0,0.5,0.23750000000000002,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Arsenal 0 - [1] Real Madrid - K. Mbappé 2',3232,282,1796846537.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Real Madrid have qualified for the UEFA Champions League Round of Sixteen,2270,168,1796853298.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,soccer,Arsenal 2 - [4] Real Madrid - J. Bellingham 45+2',2664,601,1796849301.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Chinese tourist at the Isle of Man TT for the first time,9286,454,1796863508.0,0.0,0.0,0.0,0.0,1.0,0.125,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Mbappe absolutely breaking Konsa’s ankles un his run to goal against Arsenal,1807,98,1796862421.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Former Dolphins star Tyreek Hill suspended for rest of 2026 season for violating league's personal conduct policy | Hill was found liable on two counts related to domestic violence with his estranged wife in a civil trial in October,591,48,1796862775.0,0.0,1.0,0.0,0.0,0.0,-0.02,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Christian Eriksen announces his retirement from football aged 34,1314,51,1796820822.0,0.0,0.0,0.0,0.0,0.0,-0.05,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"Rookie Kirsten Simms breaks PWHL record with hat trick, 2 assists as Sceptres drub Havoc 10-2",65,1,1796873132.0,1.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,The UFC’s Deal With the Russian Mafia,262,15,1796842859.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Jalen Brunson Named TIME’s 2026 Athlete of the Year,297,67,1796829474.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Former NBA star Malik Beasley expected to change his plea to guilty over gambling charges | The change of plea hearing comes months after Beasley initially pleaded not guilty in New York federal court and was released on bond.,410,24,1796817480.0,0.0,0.0,0.0,0.0,0.0,-0.035606060606060606,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Haudenosaunee Nationals 'optimistic' about playing lacrosse at L.A. Olympics,47,0,1796854508.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Lewis Hamilton hits back after Elon Musk ‘hypocrite’ criticism: ‘I’ll keep speaking up’,2637,301,1796763016.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"Jim Mora accused of abuse, meddling in player care at CSU",141,11,1796803706.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Olympian Ilona Maher’s Rugby Comeback Cut Short After Tearing Her Hamstring 'Right Off the Bone',771,58,1796768554.0,0.0,0.0,0.0,0.0,0.0,0.14285714285714285,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,2 Houston players heads collide resulting in an Alabama breakaway,485,53,1796775528.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"In Cricket there is no strike zone this means the bowler has the freedom to aim anywhere including the batsmans chest and head, In the 2003 Lahore test, Gary Kirsten gets hit by a bouncer by the fastest bowler in the world - Shoaib Akhtar",2289,738,1796741197.0,0.0,1.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"MLB, players' union set to resume labor talks on Thursday",174,37,1796772507.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"In 2026, LeBron James was the most-viewed player on Sports Reference in 49/50 states. Pete Crow-Armstrong won Illinois.",167,5,1796747151.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"In cricket, a curvevall could be represented as an inswinger or an outswinger since there is no strikezone. James anderson the king of it.",0,6,1796886172.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,"Anand Gupte, Canberra Chill defender and Captain, scores the winning goal with 7 seconds remaining after a Ben Staines full pitch-length counter-attack in the 2026 Australian Hockey One men's semi-final against defending champions HC Melbourne.",514,38,1796719556.0,0.0,1.0,0.0,0.0,0.0,0.225,lexicon
+2026-12-10T11:45:15Z,street_topics,sports,Jury finds Guardians closer Clase guilty in 'rigged pitches' case,144,3,1796714774.0,0.0,0.0,0.0,0.0,0.0,-0.5,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,Supreme Court Unanimously Rules Against Paramount in Video Privacy Law Dispute,7236,185,1796853037.0,0.0,0.0,0.0,0.0,0.0,0.1,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,Official Poster for 'Spaceballs: The New One',23501,747,1796839187.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"Gen Z is Least Comfortable With Hollywood Writers Using AI, Study Shows",3870,562,1796846864.0,0.0,0.0,0.0,0.0,0.0,0.05000000000000002,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"First Image from 'Dear Kevin Bacon', Starring Jake Johnson and Jessica Williams - Follows a Woman Who Falls in Love With a Man Based on the Secret Fan Letters That He Sends to Kevin Bacon.",1425,96,1796865198.0,0.5,0.0,0.0,0.0,0.5,0.11666666666666665,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,Spaceballs: The New One | Official Trailer,5843,808,1796838376.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,'Dune: Part Three' -  Review Thread,1821,1016,1796853659.0,0.0,0.0,0.0,0.0,0.0,0.075,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,James Cameron “Fired” ‘Avatar’ Stunt Coordinator Garrett Warren So He’d Start Directing. Now We Have ‘Painter’,1142,59,1796860873.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"John Dies at the End (2012) - In this slacker cosmic horror-comedy, Dave convinces a journalist (Paul Giamatti) to look at something out of the corner of his eye.",1559,266,1796852740.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,New Poster for 'Sonic the Hedgehog 4',6397,564,1796825115.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"First Image of Chloë Sevigny in Erotic-Folk-Horror 'The Lonely Woman' - Decades after witnessing her first love’s brutal death in a mountain tunnel, a lonely woman encounters a mysterious stranger who awakens memories she has struggled to bury.",807,48,1796858732.0,0.25,0.0,0.0,0.25,0.5,0.07812500000000001,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,Sonic the Hedgehog 4 | Official Trailer,3030,952,1796824462.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"First Poster For ‘THE LAND OF NOD’, a new horror film from director Kyle Edward Ball (‘Skinamarink’). The film follows residents of a remote Arctic town who all begin experiencing the same disturbing nightmares.",1184,135,1796839431.0,0.0,0.0,0.0,0.0,1.0,-0.042727272727272725,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,All 4 Matrix films dropped on Netflix today - Talk about nostalgia!,146,153,1796878395.0,0.5,0.0,0.0,0.0,0.5,0.2111111111111111,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,Spaceballs: The New One | Teaser Trailer Announce,713,47,1796843605.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"New Image from Musical 'Octet' - Directed by Lin-Manuel Miranda ('Hamilton', 'In the Heights') - Starring Amanda Seyfried, Rachel Zegler, Sheryl Lee Ralph, Jonathan Groff, Tramell Tillman, Gaten Matarazzo, Phillipa Soo, and Paul-Jordan Jansen",880,65,1796837583.0,0.0,0.0,0.0,0.0,0.0,0.06818181818181818,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"First Image from A24's 'Land of Nod' from Kyle Edward Ball (Director of 'Skinamarink') - In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.",626,52,1796837248.0,0.0,0.0,0.0,0.0,1.0,-0.19,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,Nathan Fielder Weighs In On You Can See Everything Documentary Debate,2438,865,1796809784.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,movies,"‘Bond 26’: Denis Villeneuve Talks 007’s Loneliness & Emotional Armor, Says He Finds The Idea Of Bond As A Wounded Character Interesting In Fleming's Books",609,140,1796833106.0,0.0,0.0,0.0,0.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,street_topics,music,"Aaron Carter’s Son Prince Lyric Carter, 5, Gets $850,000 Settlement in Wrongful Death Case",1882,278,1796873285.0,0.0,0.0,0.0,1.0,0.0,0.25,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Rapper Azealia Banks Slammed for Racist Rant Spewing False Allegations About Jacky Liang,1156,273,1796872220.0,0.0,1.0,0.0,0.0,0.0,-0.4000000000000001,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Danielle Parton announces she is cancer-free after aunt Dolly Parton's death,185,8,1796896937.0,0.0,0.0,0.0,1.0,0.0,0.4,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Blondie - Heart Of Glass [Disco/New Wave] (1978),214,0,1796871091.0,0.0,0.0,0.0,0.0,0.0,0.13636363636363635,lexicon
+2026-12-10T11:45:15Z,street_topics,music,D4vd: Celeste Rivas' Family Files to Dismiss Wrongful Death Lawsuit Against Singer,1879,373,1796826811.0,0.0,0.0,0.0,1.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,music,"Spotify cuts around 400 jobs, approximately 5% of its global workforce",1228,142,1796823146.0,0.0,0.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Grammy-Winning Singer Brandi Carlile Says Trump Voters Were 'Fing Scammed' Over Broken Promises,949,340,1796826452.0,0.0,0.0,0.0,0.0,0.0,0.04999999999999999,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Adéla wishes fans would spend less time on their phones at shows,733,262,1796827316.0,0.0,0.0,0.0,0.0,0.0,-0.16666666666666666,lexicon
+2026-12-10T11:45:15Z,street_topics,music,The Cars – Just What I Needed [Rock],213,14,1796848733.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Does anyone here still listen to music on cassette tapes? Do you still have your own cassette collections?,18,25,1796889515.0,0.0,0.0,0.0,0.0,0.0,0.24727272727272726,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Give me your BANGERS,337,1482,1796830919.0,0.0,0.0,0.0,0.0,0.0,0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Alice In Chains - What The Hell Have I [GrungeRock],64,12,1796862190.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Musical perfection: 10 albums that don’t have any bad songs,14,58,1796895150.0,0.0,0.0,0.0,0.0,0.0,-0.3499999999999999,lexicon
+2026-12-10T11:45:15Z,street_topics,music,‘George Michael: The Faith Tour’ Concert Movie Wins Cheers From Critics,70,3,1796858372.0,1.0,0.0,0.0,0.0,0.0,0.3,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Propellerheads feat Shirley Bassey - History Repeating [Electronic/Jazz],199,15,1796837006.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Günther - Ding Dong Song [Dance],43,5,1796866336.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,music,"With Vevo shutting down, what happens to all the official music videos on YouTube?",191,39,1796836057.0,0.0,0.0,0.0,0.0,0.0,0.09444444444444444,lexicon
+2026-12-10T11:45:15Z,street_topics,music,Kyuss - Green Machine [Stoner Metal] (1992),84,2,1796852368.0,0.0,0.0,0.0,0.0,0.0,-0.2,lexicon
+2026-12-10T11:45:15Z,street_topics,music,What happened to The chromatics? They were so good in 2010s.,41,19,1796865532.0,1.0,0.0,0.0,0.0,0.0,0.3499999999999999,lexicon
+2026-12-10T11:45:15Z,street_topics,music,25 Albums I Love,32,32,1796868038.0,1.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What’s a bad career to enter right now?,2956,1529,1796865689.0,0.0,0.0,0.0,0.0,0.0,-0.20714285714285707,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What’s a celebrity secret you know is 100% true but has never been made public?,5991,7361,1796848330.0,0.0,0.0,0.0,0.0,0.0,-0.01666666666666668,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"If the name Dante was mentioned but you don't know the context, which Dante will you think of first?",899,2498,1796869318.0,0.0,0.0,0.0,0.0,1.0,0.25,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What historical event would be completely unbelievable if there wasn't evidence that it happened?,1199,639,1796856935.0,0.0,0.0,0.0,0.0,0.0,-0.125,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What athlete has the best story to becoming pro?,792,699,1796859602.0,0.0,0.0,0.0,0.0,0.0,0.725,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"What, in your opinion, was the most selfless act ever recorded in humanity’s history?",720,762,1796860106.0,0.0,0.0,0.0,0.0,0.0,0.5,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What's one American dish that Europeans actually admit is pretty good?,549,1689,1796863482.0,1.0,0.0,0.0,0.0,0.0,0.2375,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"What hobby is filled with people who take themselves way too seriously, and why do you think that is?",1095,1274,1796844564.0,0.0,0.0,0.0,0.0,0.0,0.033333333333333354,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What comedies are a 10/10?,1829,3632,1796834171.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What is the most dangerous country in the world ?,129,432,1796885074.0,0.0,0.0,1.0,0.0,0.0,-0.04999999999999999,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"People with depression, what do you wish someone would say instead of the usual “I’m sorry” or “I’m here for you”?",3817,1432,1796817633.0,0.0,0.0,0.0,0.0,0.0,-0.375,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What's an example of someone being so smart that it actually became scary?,3196,1016,1796820725.0,0.0,0.0,0.0,0.0,0.0,-0.09523809523809523,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"To the men who have lived and learned, what’s one lesson life taught you the hard way that you wish every young man could learn sooner?",478,556,1796857082.0,0.0,0.0,0.0,0.0,0.0,-0.09583333333333334,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,Which TV character carried their entire show?,287,508,1796858847.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"You get to talk to your first ex for 30 seconds, what's the first sentence you say?",218,881,1796860973.0,0.0,0.0,0.0,0.0,1.0,0.25,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What's your favourite video game no one seems to remember?,82,623,1796878917.0,0.0,0.0,0.0,0.0,0.0,-0.4,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What became so expensive that you no longer enjoy it?,310,1485,1796851313.0,0.0,0.0,0.0,0.0,0.0,-0.04999999999999999,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,What's a phrase people say in work meetings that makes you want to launch yourself out of a window??,24,169,1796901260.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,"How do you feel about Marco Rubio calling Zelensky ""ungrateful""?",285,627,1796851100.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
+2026-12-10T11:45:15Z,street_topics,AskReddit,How do you feel about Ukraine joining NATO?,78,254,1796876210.0,0.0,0.0,0.0,0.0,0.0,0.0,lexicon
