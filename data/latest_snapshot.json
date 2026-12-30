@@ -1,8 +1,8 @@
 {
   "version": "1.5.0",
-  "timestamp_utc": "2026-12-30T15:46:32Z",
-  "file_stem": "2026-12-30_1546",
-  "n_posts": 1037,
+  "timestamp_utc": "2026-12-30T21:49:13Z",
+  "file_stem": "2026-12-30_2149",
+  "n_posts": 1038,
   "n_subreddits": 57,
   "n_regions": 8,
   "score_source": "lexicon",
@@ -24,150 +24,138 @@
     ]
   },
   "overall": {
-    "n": 1037,
+    "n": 1038,
     "mood": {
-      "joy": 0.2674019607843138,
-      "anger": 0.33039215686274515,
-      "fear": 0.1258578431372549,
-      "sadness": 0.1268382352941177,
-      "surprise": 0.14950980392156865
+      "joy": 0.3028290282902829,
+      "anger": 0.32287822878228783,
+      "fear": 0.11217712177121769,
+      "sadness": 0.11808118081180811,
+      "surprise": 0.14403444034440346
     },
-    "polarity": 0.03863014640428888,
+    "polarity": 0.04456398373277185,
     "dominant": "anger"
   },
   "by_region": {
     "global_news": {
-      "n": 134,
+      "n": 133,
       "mood": {
-        "joy": 0.10576923076923078,
-        "anger": 0.5320512820512822,
-        "fear": 0.20833333333333337,
-        "sadness": 0.07692307692307693,
-        "surprise": 0.07692307692307693
+        "joy": 0.1761006289308176,
+        "anger": 0.4339622641509434,
+        "fear": 0.2389937106918239,
+        "sadness": 0.09433962264150944,
+        "surprise": 0.05660377358490566
       },
-      "polarity": 0.007097410673903209,
+      "polarity": 0.019282340436744302,
       "dominant": "anger"
     },
     "south_asia": {
       "n": 109,
       "mood": {
-        "joy": 0.3709677419354839,
-        "anger": 0.2903225806451613,
-        "fear": 0.08064516129032258,
-        "sadness": 0.1935483870967742,
-        "surprise": 0.06451612903225806
+        "joy": 0.39655172413793105,
+        "anger": 0.3620689655172414,
+        "fear": 0.06896551724137931,
+        "sadness": 0.10344827586206896,
+        "surprise": 0.06896551724137931
       },
-      "polarity": 0.04676134433015168,
+      "polarity": 0.06690294849985218,
       "dominant": "joy"
     },
     "east_asia": {
-      "n": 106,
+      "n": 109,
       "mood": {
-        "joy": 0.2368421052631579,
-        "anger": 0.34210526315789475,
-        "fear": 0.13157894736842107,
-        "sadness": 0.10526315789473685,
-        "surprise": 0.1842105263157895
+        "joy": 0.32575757575757575,
+        "anger": 0.25,
+        "fear": 0.06818181818181818,
+        "sadness": 0.09090909090909091,
+        "surprise": 0.2651515151515152
       },
-      "polarity": 0.06711635170572167,
-      "dominant": "anger"
+      "polarity": 0.06276323806345105,
+      "dominant": "joy"
     },
     "se_asia_oceania": {
       "n": 108,
       "mood": {
-        "joy": 0.43478260869565216,
-        "anger": 0.13043478260869565,
-        "fear": 0.15217391304347824,
-        "sadness": 0.043478260869565216,
-        "surprise": 0.23913043478260868
+        "joy": 0.42857142857142855,
+        "anger": 0.14285714285714285,
+        "fear": 0.16666666666666666,
+        "sadness": 0.047619047619047616,
+        "surprise": 0.21428571428571427
       },
-      "polarity": 0.04242556740241925,
+      "polarity": 0.05132844650205762,
       "dominant": "joy"
     },
     "middle_east_africa": {
-      "n": 136,
+      "n": 137,
       "mood": {
-        "joy": 0.30272108843537415,
-        "anger": 0.4489795918367348,
-        "fear": 0.020408163265306124,
-        "sadness": 0.12585034013605445,
-        "surprise": 0.10204081632653063
+        "joy": 0.3366666666666666,
+        "anger": 0.43,
+        "fear": 0.02,
+        "sadness": 0.12333333333333332,
+        "surprise": 0.09000000000000001
       },
-      "polarity": 0.07646836847112581,
+      "polarity": 0.08633015679913492,
       "dominant": "anger"
     },
     "europe": {
-      "n": 168,
+      "n": 167,
       "mood": {
-        "joy": 0.28484848484848485,
-        "anger": 0.28888888888888886,
-        "fear": 0.12828282828282828,
-        "sadness": 0.12121212121212119,
-        "surprise": 0.17676767676767677
+        "joy": 0.3794117647058824,
+        "anger": 0.28921568627450983,
+        "fear": 0.10980392156862748,
+        "sadness": 0.10294117647058823,
+        "surprise": 0.11862745098039217
       },
-      "polarity": 0.021607674457376838,
-      "dominant": "anger"
+      "polarity": 0.03699372373025067,
+      "dominant": "joy"
     },
     "americas": {
-      "n": 141,
+      "n": 139,
       "mood": {
-        "joy": 0.2083333333333334,
-        "anger": 0.32638888888888895,
-        "fear": 0.1527777777777778,
-        "sadness": 0.12500000000000003,
-        "surprise": 0.18750000000000003
+        "joy": 0.2173913043478261,
+        "anger": 0.36231884057971014,
+        "fear": 0.13768115942028988,
+        "sadness": 0.10869565217391305,
+        "surprise": 0.17391304347826092
       },
-      "polarity": 0.019733986265901154,
+      "polarity": 0.013223836515203417,
       "dominant": "anger"
     },
     "street_topics": {
-      "n": 135,
+      "n": 136,
       "mood": {
-        "joy": 0.29268292682926833,
-        "anger": 0.1056910569105691,
-        "fear": 0.14634146341463417,
-        "sadness": 0.20325203252032523,
-        "surprise": 0.25203252032520324
+        "joy": 0.26495726495726496,
+        "anger": 0.1495726495726496,
+        "fear": 0.07264957264957266,
+        "sadness": 0.22649572649572647,
+        "surprise": 0.28632478632478636
       },
-      "polarity": 0.04076183862433865,
-      "dominant": "joy"
+      "polarity": 0.030680004844568683,
+      "dominant": "surprise"
     }
   },
   "by_subreddit_top": {
     "news": {
       "n": 20,
       "mood": {
-        "joy": 0.12500000000000003,
-        "anger": 0.5000000000000001,
-        "fear": 0.12500000000000003,
-        "sadness": 0.12500000000000003,
-        "surprise": 0.12500000000000003
+        "joy": 0.11111111111111112,
+        "anger": 0.4444444444444445,
+        "fear": 0.11111111111111112,
+        "sadness": 0.22222222222222224,
+        "surprise": 0.11111111111111112
       },
-      "polarity": -0.0034027777777777767,
-      "dominant": "anger"
-    },
-    "internationalpolitics": {
-      "n": 20,
-      "mood": {
-        "joy": 0.0,
-        "anger": 0.6388888888888888,
-        "fear": 0.11111111111111109,
-        "sadness": 0.16666666666666666,
-        "surprise": 0.08333333333333333
-      },
-      "polarity": 0.002138888888888886,
+      "polarity": 0.026597222222222223,
       "dominant": "anger"
     },
     "environment": {
       "n": 20,
       "mood": {
-        "joy": 0.0,
-        "anger": 0.25,
-        "fear": 0.7499999999999999,
+        "joy": 0.4,
+        "anger": 0.0,
+        "fear": 0.6,
         "sadness": 0.0,
         "surprise": 0.0
       },
-      "polarity": 0.05480429292929294,
+      "polarity": 0.048276515151515154,
       "dominant": "fear"
     },
     "spain": {
@@ -191,79 +179,103 @@
         "sadness": 0.0,
         "surprise": 0.0
       },
-      "polarity": 0.07979761904761903,
+      "polarity": 0.08479761904761904,
       "dominant": "joy"
     },
     "technology": {
       "n": 20,
       "mood": {
-        "joy": 0.0,
-        "anger": 0.0,
-        "fear": 0.5,
-        "sadness": 0.0,
-        "surprise": 0.5
+        "joy": 0.25,
+        "anger": 0.5,
+        "fear": 0.0,
+        "sadness": 0.25,
+        "surprise": 0.0
       },
-      "polarity": -0.11102182539682537,
-      "dominant": "fear"
+      "polarity": -0.17139448051948053,
+      "dominant": "anger"
     },
     "science": {
       "n": 20,
       "mood": {
-        "joy": 0.0,
+        "joy": 0.16666666666666669,
         "anger": 0.05555555555555556,
-        "fear": 0.4722222222222222,
-        "sadness": 0.08333333333333334,
+        "fear": 0.22222222222222224,
+        "sadness": 0.16666666666666669,
         "surprise": 0.38888888888888884
       },
-      "polarity": 0.10424204545454548,
-      "dominant": "fear"
+      "polarity": 0.09782986357077267,
+      "dominant": "surprise"
+    },
+    "music": {
+      "n": 20,
+      "mood": {
+        "joy": 0.35714285714285715,
+        "anger": 0.35714285714285715,
+        "fear": 0.0,
+        "sadness": 0.28571428571428575,
+        "surprise": 0.0
+      },
+      "polarity": 0.06015151515151516,
+      "dominant": "joy"
     },
     "AskReddit": {
       "n": 20,
       "mood": {
         "joy": 0.25,
         "anger": 0.25,
-        "fear": 0.16666666666666666,
-        "sadness": 0.3333333333333333,
-        "surprise": 0.0
+        "fear": 0.0,
+        "sadness": 0.25,
+        "surprise": 0.25
       },
-      "polarity": 0.005082521645021642,
-      "dominant": "sadness"
+      "polarity": 0.07458333333333335,
+      "dominant": "joy"
     },
     "geopolitics": {
       "n": 19,
       "mood": {
-        "joy": 0.08333333333333333,
-        "anger": 0.6666666666666666,
-        "fear": 0.25,
-        "sadness": 0.0,
+        "joy": 0.07142857142857142,
+        "anger": 0.6428571428571429,
+        "fear": 0.14285714285714285,
+        "sadness": 0.14285714285714285,
         "surprise": 0.0
       },
-      "polarity": -0.018394471026049974,
+      "polarity": -0.029681020733652325,
+      "dominant": "anger"
+    },
+    "internationalpolitics": {
+      "n": 19,
+      "mood": {
+        "joy": 0.04545454545454545,
+        "anger": 0.6515151515151515,
+        "fear": 0.1212121212121212,
+        "sadness": 0.0909090909090909,
+        "surprise": 0.0909090909090909
+      },
+      "polarity": 0.001461988304093562,
       "dominant": "anger"
     },
     "climate": {
       "n": 19,
       "mood": {
-        "joy": 0.3125,
-        "anger": 0.1875,
-        "fear": 0.25,
+        "joy": 0.3541666666666667,
+        "anger": 0.22916666666666663,
+        "fear": 0.2916666666666667,
         "sadness": 0.0,
-        "surprise": 0.25
+        "surprise": 0.12499999999999999
       },
-      "polarity": 0.0694520202020202,
+      "polarity": 0.03632539953780556,
       "dominant": "joy"
     },
     "srilanka": {
       "n": 19,
       "mood": {
-        "joy": 0.3333333333333333,
+        "joy": 0.5,
         "anger": 0.25,
-        "fear": 0.08333333333333333,
-        "sadness": 0.3333333333333333,
+        "fear": 0.0,
+        "sadness": 0.25,
         "surprise": 0.0
       },
-      "polarity": 0.07112433862433863,
+      "polarity": 0.09369125939849625,
       "dominant": "joy"
     },
     "japan": {
@@ -278,16 +290,28 @@
       "polarity": 0.07390350877192983,
       "dominant": "surprise"
     },
+    "korea": {
+      "n": 19,
+      "mood": {
+        "joy": 0.25,
+        "anger": 0.5,
+        "fear": 0.0,
+        "sadness": 0.0,
+        "surprise": 0.25
+      },
+      "polarity": 0.06417147780164698,
+      "dominant": "anger"
+    },
     "singapore": {
       "n": 19,
       "mood": {
-        "joy": 0.0,
+        "joy": 0.2,
         "anger": 0.0,
-        "fear": 0.125,
-        "sadness": 0.5,
-        "surprise": 0.375
+        "fear": 0.1,
+        "sadness": 0.4,
+        "surprise": 0.3
       },
-      "polarity": 0.07697102604997343,
+      "polarity": 0.03223418394471025,
       "dominant": "sadness"
     },
     "malaysia": {
@@ -299,7 +323,7 @@
         "sadness": 0.0,
         "surprise": 0.25
       },
-      "polarity": -0.013325358851674641,
+      "polarity": -0.013325358851674634,
       "dominant": "joy"
     },
     "pacific": {
@@ -317,49 +341,49 @@
     "israel": {
       "n": 19,
       "mood": {
-        "joy": 0.25,
-        "anger": 0.5625,
-        "fear": 0.125,
-        "sadness": 0.0625,
-        "surprise": 0.0
+        "joy": 0.1111111111111111,
+        "anger": 0.611111111111111,
+        "fear": 0.1111111111111111,
+        "sadness": 0.0,
+        "surprise": 0.16666666666666666
       },
-      "polarity": 0.10678166375534798,
+      "polarity": 0.06061938305359357,
       "dominant": "anger"
     },
     "lebanon": {
       "n": 19,
       "mood": {
-        "joy": 0.4,
-        "anger": 0.4,
+        "joy": 0.5,
+        "anger": 0.16666666666666666,
         "fear": 0.0,
-        "sadness": 0.0,
-        "surprise": 0.2
+        "sadness": 0.16666666666666666,
+        "surprise": 0.16666666666666666
       },
-      "polarity": 0.15973997493734338,
+      "polarity": 0.20114557226399332,
       "dominant": "joy"
     },
     "europe": {
       "n": 19,
       "mood": {
         "joy": 0.0,
-        "anger": 0.0,
-        "fear": 0.5,
-        "sadness": 0.25,
-        "surprise": 0.25
+        "anger": 0.5,
+        "fear": 0.3333333333333333,
+        "sadness": 0.16666666666666666,
+        "surprise": 0.0
       },
-      "polarity": 0.0791814764183185,
-      "dominant": "fear"
+      "polarity": 0.03663761676919571,
+      "dominant": "anger"
     },
     "unitedkingdom": {
       "n": 19,
       "mood": {
-        "joy": 0.6,
-        "anger": 0.2,
+        "joy": 0.5714285714285714,
+        "anger": 0.2857142857142857,
         "fear": 0.0,
-        "sadness": 0.2,
+        "sadness": 0.14285714285714285,
         "surprise": 0.0
       },
-      "polarity": -0.058215249662618075,
+      "polarity": -0.06786437246963561,
       "dominant": "joy"
     },
     "italy": {
@@ -371,20 +395,32 @@
         "sadness": 0.0,
         "surprise": 0.0
       },
-      "polarity": 0.02236842105263158,
+      "polarity": 0.02280701754385965,
       "dominant": "joy"
     },
     "brazil": {
       "n": 19,
       "mood": {
-        "joy": 0.5,
-        "anger": 0.16666666666666666,
+        "joy": 0.6,
+        "anger": 0.2,
         "fear": 0.0,
-        "sadness": 0.16666666666666666,
-        "surprise": 0.16666666666666666
+        "sadness": 0.2,
+        "surprise": 0.0
       },
-      "polarity": 0.05179710640236957,
+      "polarity": 0.050218159033948516,
       "dominant": "joy"
+    },
+    "chile": {
+      "n": 19,
+      "mood": {
+        "joy": 0.0,
+        "anger": 0.0,
+        "fear": 1.0,
+        "sadness": 0.0,
+        "surprise": 0.0
+      },
+      "polarity": 0.0,
+      "dominant": "fear"
     },
     "nyc": {
       "n": 19,
@@ -395,81 +431,45 @@
         "sadness": 0.07142857142857142,
         "surprise": 0.2857142857142857
       },
-      "polarity": 0.024246753246753246,
+      "polarity": -0.003914331282752341,
       "dominant": "anger"
-    },
-    "soccer": {
-      "n": 19,
-      "mood": {
-        "joy": 0.4444444444444444,
-        "anger": 0.0,
-        "fear": 0.1111111111111111,
-        "sadness": 0.1111111111111111,
-        "surprise": 0.3333333333333333
-      },
-      "polarity": 0.1150692783094099,
-      "dominant": "joy"
-    },
-    "sports": {
-      "n": 19,
-      "mood": {
-        "joy": 0.2857142857142857,
-        "anger": 0.0,
-        "fear": 0.07142857142857142,
-        "sadness": 0.21428571428571427,
-        "surprise": 0.42857142857142855
-      },
-      "polarity": 0.08587719298245615,
-      "dominant": "surprise"
-    },
-    "music": {
-      "n": 19,
-      "mood": {
-        "joy": 0.2857142857142857,
-        "anger": 0.2857142857142857,
-        "fear": 0.0,
-        "sadness": 0.42857142857142855,
-        "surprise": 0.0
-      },
-      "polarity": 0.06294903926482874,
-      "dominant": "sadness"
     }
   },
   "themes": [
     {
       "term": "cuba",
-      "n": 52
+      "n": 46
     },
     {
       "term": "trump",
-      "n": 41
-    },
-    {
-      "term": "more",
-      "n": 36
+      "n": 39
     },
     {
       "term": "year",
-      "n": 35
+      "n": 36
+    },
+    {
+      "term": "more",
+      "n": 32
     },
     {
       "term": "people",
-      "n": 33
-    },
-    {
-      "term": "russian",
-      "n": 26
+      "n": 29
     },
     {
       "term": "says",
-      "n": 25
+      "n": 27
     },
     {
       "term": "china",
-      "n": 24
+      "n": 25
     },
     {
-      "term": "strikes",
+      "term": "russian",
+      "n": 22
+    },
+    {
+      "term": "against",
       "n": 21
     },
     {
@@ -477,13 +477,13 @@
       "n": 21
     },
     {
-      "term": "could",
-      "n": 20
+      "term": "years",
+      "n": 21
     },
     {
       "term": "world",
-      "n": 18
+      "n": 19
     }
   ],
-  "street_line": "The street is running anger (33%) \u2014 themes: cuba, trump, more, year. Loudest desk: global news."
+  "street_line": "The street is running anger (32%) \u2014 themes: cuba, trump, year, more. Loudest desk: global news."
 }
